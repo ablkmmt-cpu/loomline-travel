@@ -950,8 +950,8 @@
 /* A quiet vertical cue; desktop restores the downward light sweep below. */
 .home-page .hero-discover span {
   width: 1px;
-  background: rgba(247, 245, 239, 0.58);
-  box-shadow: none;
+  background: rgba(237, 188, 103, .84);
+  box-shadow: 0 0 0 1px rgb(37 26 17 / 38%);
 }
 
 .home-page .hero-discover span::after {
@@ -962,11 +962,11 @@
 @media (min-width: 761px) {
   .home-page .hero-discover span {
     width: 2px;
-    background: rgba(247, 245, 239, .28);
+    background: rgba(203, 153, 75, .67);
   }
   .home-page .hero-discover span::after {
     display: block;
-    background: linear-gradient(180deg, transparent, #fffdf8 50%, transparent);
+    background: linear-gradient(180deg, transparent 0%, #d79539 27%, #ffcb70 50%, #d79539 73%, transparent 100%);
     box-shadow: none;
     animation: hero-line-run 1.75s linear infinite;
   }
