@@ -951,7 +951,7 @@
 .home-page .hero-discover span {
   width: 1px;
   background: rgba(237, 188, 103, .84);
-  box-shadow: 0 0 0 1px rgb(37 26 17 / 38%);
+  box-shadow: none;
 }
 
 .home-page .hero-discover span::after {
@@ -962,7 +962,7 @@
 @media (min-width: 761px) {
   .home-page .hero-discover span {
     width: 2px;
-    background: rgba(203, 153, 75, .67);
+    background: transparent;
   }
   .home-page .hero-discover span::after {
     display: block;
