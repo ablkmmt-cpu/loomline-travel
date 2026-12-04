@@ -1,5 +1,8 @@
 /* Motion only: preserve the existing homepage geometry and typography. */
-.home-page .hero-carousel, .home-page .hero-bg, .home-page .hero-bg.is-active { transform: none; transition: none; }
+.home-page .hero-carousel { isolation: isolate; transform: none; }
+.home-page .hero-bg { z-index: 0; opacity: 0; transform: none; transition: opacity 860ms cubic-bezier(.32,.02,.25,1); }
+.home-page .hero-bg.is-active { z-index: 2; opacity: 1; transform: none; }
+.home-page .hero-bg.is-outgoing { z-index: 1; opacity: 1; transition: none; }
 .home-page .nav-links > a { text-underline-offset: 6px; text-decoration-thickness: 1px; transition: color 180ms ease; }
 .home-page .nav-links > a[aria-current="location"] { color: var(--home-brass-light); text-decoration-line: underline; }
 .home-page .faq-item { overflow-anchor: none; }

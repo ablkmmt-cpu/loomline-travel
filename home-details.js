@@ -1,33 +1,6 @@
 (() => {
   if (!document.body.classList.contains('home-page')) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const running = new Set();
-  const groups = [
-    [...document.querySelectorAll('.home-promise')],
-    [...document.querySelectorAll('.traveler-reviews-intro > *, .traveler-review-card')],
-    [...document.querySelectorAll('.about-copy > p, .about-copy > h2, .founder-profile, .about-social')],
-    [...document.querySelectorAll('.plan-panel > .about-kicker, .plan-panel > h2, .plan-panel > .form-intro')]
-  ];
-  const delays = new Map();
-  groups.forEach(group => group.forEach((element, index) => delays.set(element, (index % 4) * 65)));
-  const enter = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      enter.unobserve(entry.target);
-      if (reduced.matches || entry.boundingClientRect.bottom < 0) return;
-      const animation = entry.target.animate([
-        {opacity: 0, transform: 'translateY(8px)'},
-        {opacity: 1, transform: 'translateY(0)'}
-      ], {duration: 440, delay: delays.get(entry.target), easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'backwards'});
-      running.add(animation);
-      animation.finished.catch(() => {}).finally(() => { running.delete(animation); animation.cancel(); });
-    });
-  }, {threshold: .12});
-  delays.forEach((_, element) => enter.observe(element));
-  reduced.addEventListener('change', () => {
-    if (reduced.matches) running.forEach(animation => animation.cancel());
-  });
-
   const form = document.querySelector('[data-trip-form]');
   if (!form) return;
   const button = form.querySelector('button[type="submit"]');
