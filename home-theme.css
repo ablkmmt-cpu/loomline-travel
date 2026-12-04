@@ -2562,25 +2562,26 @@
   }
 }
 
-/* Review link: obvious interaction without changing the row's geometry. */
+/* Review link stays a text link; the interaction has no fill or layout shift. */
 .home-page .traveler-review-card footer > a {
-  border-radius: 5px;
-  transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .26em;
+  transition: color 180ms ease, text-decoration-color 180ms ease;
 }
 .home-page .traveler-review-card footer > a:focus-visible {
-  color: #fff;
-  background-color: #14283a;
-  box-shadow: 0 0 0 7px #14283a;
-  outline: 2px solid #9a743f;
-  outline-offset: 9px;
+  color: #8a632f;
+  text-decoration-color: currentColor;
+  outline: 2px solid #8a632f;
+  outline-offset: 5px;
 }
 @media (hover: hover) and (pointer: fine) {
   .home-page .traveler-review-card footer > a:hover {
-    color: #fff;
-    background-color: #14283a;
-    box-shadow: 0 0 0 7px #14283a;
+    color: #8a632f;
+    text-decoration-color: currentColor;
   }
-  .home-page .traveler-review-card footer > a:hover svg { transform: translate(3px,-3px); }
+  .home-page .traveler-review-card footer > a:hover svg { transform: translate(2px, -2px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .home-page .traveler-review-card footer > a,
