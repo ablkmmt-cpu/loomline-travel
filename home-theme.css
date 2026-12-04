@@ -2561,3 +2561,29 @@
     font-size: 14px;
   }
 }
+
+/* Review link: obvious interaction without changing the row's geometry. */
+.home-page .traveler-review-card footer > a {
+  border-radius: 5px;
+  transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+.home-page .traveler-review-card footer > a:focus-visible {
+  color: #fff;
+  background-color: #14283a;
+  box-shadow: 0 0 0 7px #14283a;
+  outline: 2px solid #9a743f;
+  outline-offset: 9px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-page .traveler-review-card footer > a:hover {
+    color: #fff;
+    background-color: #14283a;
+    box-shadow: 0 0 0 7px #14283a;
+  }
+  .home-page .traveler-review-card footer > a:hover svg { transform: translate(3px,-3px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .traveler-review-card footer > a,
+  .home-page .traveler-review-card footer > a svg { transition: none; }
+  .home-page .traveler-review-card footer > a:hover svg { transform: none; }
+}
