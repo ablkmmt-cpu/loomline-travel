@@ -1,0 +1,24 @@
+/* Feedback and small transitions only. No changes to section layout. */
+.home-page .trip-form :is(input, select, textarea) { transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease; }
+.home-page .trip-form :is(input, select, textarea):focus-visible { outline: 2px solid var(--home-blue); outline-offset: 2px; }
+.home-page .trip-form [aria-invalid="true"] { border-color: #a13f36; box-shadow: 0 0 0 2px rgba(161,63,54,.1); }
+.home-page .trip-form .home-field-error { display: block; margin-top: 7px; color: #943a32; font-size: 12px; line-height: 1.5; font-weight: 500; text-transform: none; letter-spacing: normal; }
+.home-page .trip-form .home-field-error[hidden],
+.home-page .home-inquiry-feedback[hidden] { display: none; }
+.home-page .home-inquiry-feedback { padding: 17px 18px; border: 1px solid var(--home-border); border-left: 3px solid var(--home-blue); border-radius: 4px; color: var(--home-blue); background: #eef1ef; }
+.home-page .home-inquiry-feedback strong { display: block; font-size: 15px; line-height: 1.5; }
+.home-page .home-inquiry-feedback p { margin: 6px 0 0; font-size: 13px; line-height: 1.65; white-space: pre-line; }
+.home-page .home-inquiry-feedback[data-state="error"] { border-left-color: #a13f36; background: #faf0ed; }
+.home-page .home-inquiry-feedback[data-state="success"] { border-left-color: #356052; }
+.home-page .home-inquiry-feedback:focus { outline: 2px solid var(--home-blue); outline-offset: 3px; }
+.home-page .trip-form[aria-busy="true"] > button[type="submit"] { cursor: progress; opacity: .75; }
+.home-page .traveler-review-card > footer a { transition: color 180ms ease; }
+.home-page .traveler-review-card > footer a svg { transition: transform 180ms ease; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home-page .traveler-review-card > footer a:hover svg { transform: translate(2px,-2px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .trip-form :is(input, select, textarea),
+  .home-page .traveler-review-card > footer a,
+  .home-page .traveler-review-card > footer a svg { transition: none; }
+}

@@ -1,0 +1,101 @@
+.home-consultants {
+  padding: 64px clamp(18px, 5vw, 72px) 80px;
+  background: #f7f5ef;
+  color: #14283a;
+  border-top: 1px solid rgba(34,33,31,.1);
+  scroll-margin-top: 110px;
+}
+.home-consultants-heading, .home-consultants-grid { width: min(1180px, 100%); margin-inline: auto; }
+.home-consultants-kicker { margin: 0 0 14px; color: #75582f; font-size: 16px; font-weight: 700; }
+.home-consultants-heading h2 { margin: 0; font-family: inherit; font-size: clamp(36px,3.6vw,52px); font-weight: 750; line-height: 1.08; letter-spacing: -.04em; }
+.home-consultants-heading > p:last-child { margin: 18px 0 0; color: #6c6a65; font-size: 17px; line-height: 1.6; }
+.home-consultants-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px; margin-top: 38px; }
+.home-consultant { display: flex; flex-direction: column; min-width: 0; }
+.home-consultant-photo { width: 100%; aspect-ratio: 1.22; overflow: hidden; border-radius: 6px; background-color: #dce5e8; }
+.home-consultant-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; display: block; }
+.home-consultant-placeholder { background-image: linear-gradient(145deg,#e0e9ef,#f1ede5); background-size: cover; background-repeat: no-repeat; }
+.photo-april { background-position: left top; }
+.photo-stephen { background-position: center top; }
+.photo-emma { background-position: right top; }
+.home-consultant-identity { margin-top: 22px; }
+.home-consultant-identity h3 { margin: 0; font-size: 30px; font-weight: 750; letter-spacing: -.035em; line-height: 1.15; }
+.home-consultant-identity p { margin: 7px 0 0; font-size: 15px; color: #6c6a65; line-height: 1.4; }
+.home-consultant-identity p span { color: #85817a; font-size: 12px; }
+.home-consultant-facts { display: grid; gap: 11px; padding: 0; margin: 22px 0 0; list-style: none; }
+.home-consultant-facts li { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; line-height: 1.6; color: #6c6a65; }
+.home-consultant-facts svg { width: 22px; height: 22px; flex: 0 0 22px; color: #9a743f; fill: none; }
+.home-consultant-intro { margin: 24px 0 28px; color: #6c6a65; font-size: 16px; line-height: 1.65; }
+.home-consultant-actions { display: flex; gap: 12px; margin-top: auto; }
+.home-consultants .consultant-contact { display: inline-flex; justify-content: center; align-items: center; gap: 9px; flex: 1; min-width: 0; min-height: 46px; padding: 11px 12px; border: 1px solid #14283a; border-radius: 5px; background: #14283a; color: #fff; font: inherit; font-size: 14px; font-weight: 650; line-height: 1.2; text-decoration: none; cursor: pointer; transition: background .18s,color .18s,border-color .18s; }
+.home-consultants .consultant-contact svg { width: 23px; height: 23px; flex: 0 0 23px; color: inherit; fill: none; }
+.home-consultants .consultant-contact-outline { color: #14283a; background: transparent; }
+.home-consultants .consultant-contact:hover { background: #d1b07d; border-color: #d1b07d; color: #14283a; }
+.home-consultants .consultant-contact:focus-visible { outline: 2px solid #9a743f; outline-offset: 4px; }
+.home-consultants .consultant-contact svg { width: 23px; height: 23px; flex: 0 0 23px; color: inherit; }
+.home-consultants .consultant-contact-outline { color: #14283a; background: transparent; }
+.home-consultant-intro { margin: 24px 0 28px; color: #6c6a65; font-size: 16px; line-height: 1.65; }
+.consultant-contact-dialog { max-width: 440px; padding: 32px; background: #f7f5ef; color: #14283a; border: 1px solid #d7d3ca; border-radius: 8px; }
+.consultant-contact-dialog::backdrop { background: rgba(20,40,58,.45); }
+.consultant-contact-dialog h3 { margin: 0 0 16px; font-size: 24px; }
+.consultant-contact-dialog p { margin: 0 0 24px; color: #6c6a65; line-height: 1.6; }
+@media (max-width: 1100px) and (min-width: 761px) { .home-consultants-grid { gap: 20px; } .home-consultant-actions { gap: 8px; } .home-consultants .consultant-contact { gap: 6px; padding-inline: 8px; font-size: 12px; } }
+/* Use width, not window height, to size desktop portraits. */
+@media (min-width: 761px) {
+  .home-consultants { padding-block: clamp(12px, 3.6vh, 34px); }
+  .home-consultants-heading, .home-consultants-grid { width: min(1080px, 100%); }
+  .home-consultants-kicker { margin-bottom: 9px; }
+  .home-consultants-heading h2 { font-size: clamp(32px,3.2vw,44px); }
+  .home-consultants-heading > p:last-child { margin-top: 10px; font-size: 16px; line-height: 1.45; }
+  .home-consultants-grid { margin-top: clamp(14px,3vh,28px); gap: clamp(14px,2vw,24px); }
+  .home-consultant { border: 1px solid rgba(20,40,58,.13); border-radius: 12px; overflow: hidden; padding: 0 var(--card-inset) 16px; --card-inset: clamp(12px,1.65vw,22px); background: #fff; }
+  .home-consultant-photo { width: calc(100% + 2 * var(--card-inset)); margin-inline: calc(-1 * var(--card-inset)); height: auto; aspect-ratio: 16 / 10; flex: none; position: relative; border-radius: 0; background-color: #f2f0eb; }
+  .home-consultant-placeholder { background-image: linear-gradient(145deg,#e0e9ef,#f1ede5); background-size: cover; position: relative; }
+  .photo-april { background-position: left top; }
+  .photo-stephen { background-position: center top; }
+  .photo-emma { background-position: right top; }
+  .home-consultant-photo::after { content: ''; position: absolute; inset: auto 0 0; height: 18%; background: linear-gradient(transparent,white); pointer-events: none; }
+  .home-consultant-identity { margin-top: 0; }
+  .home-consultant-name { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .home-consultant-identity h3 { font-size: 28px; color: #14283a; }
+  .home-consultant-language { font-size: 13px; color: #6c6a65; white-space: nowrap; }
+  .home-consultant-identity p { margin: 3px 0 0; font-size: 13px; }
+  .home-consultant-facts { border-top: 1px solid #deded9; padding-top: 9px; margin-top: 11px; gap: 6px; }
+  .home-consultant-facts li { font-size: 13px; line-height: 1.4; color: #384852; gap: 10px; }
+  .home-consultant-facts svg { width: 18px; height: 18px; flex-basis: 18px; }
+  .home-consultant-intro { font-size: 14px; line-height: 1.45; margin: 9px 0 14px; }
+  .home-consultants .consultant-contact { min-height: 44px; padding: 7px 6px; font-size: clamp(11px,1.1vw,14px); gap: 6px; border-radius: 6px; }
+  .home-consultants .consultant-contact svg { width: 19px; height: 19px; flex-basis: 19px; }
+}
+.home-consultants-preview { max-width:1180px; margin:16px auto 0; font-size:12px; text-align:center; color:#85817a; }
+.home-consultants-swipe { display: none; }
+@media (min-width: 761px) and (max-height: 660px) {
+  .home-consultants { padding-block: 14px 12px; }
+  .home-consultants-kicker { margin-bottom: 6px; }
+  .home-consultants-heading > p:last-child { margin-top: 7px; }
+  .home-consultants-grid { margin-top: 14px; }
+  .home-consultant { padding-bottom: 10px; }
+  .home-consultant-facts { padding-top: 7px; margin-top: 8px; gap: 4px; }
+  .home-consultant-intro { margin: 7px 0 10px; }
+  .home-consultants-preview { margin-top: 8px; }
+}
+@media (max-width: 760px) {
+  .home-consultants { padding: 28px 18px 32px; }
+  .home-consultants-kicker { font-size: 12px; margin-bottom: 8px; }
+  .home-consultants-heading h2 { font-size: 30px; }
+  .home-consultants-heading > p:last-child { font-size: 14px; line-height: 1.45; margin-top: 10px; }
+  .home-consultants-swipe { display: block; margin: 14px 0 0; color: #75582f; font-size: 12px; }
+  .home-consultants-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(260px,78vw); gap: 14px; margin-top: 12px; padding: 0 0 8px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: #af8751 #e7e3db; }
+  .home-consultant { scroll-snap-align: start; border: 1px solid rgba(20,40,58,.16); border-radius: 7px; overflow: hidden; padding: 0 16px 16px; }
+  .home-consultant-photo { width: calc(100% + 32px); margin-inline: -16px; height: 140px; aspect-ratio: auto; border-radius: 0; }
+  .home-consultant-identity { margin-top: 12px; }
+  .home-consultant-identity h3 { font-size: 23px; }
+  .home-consultant-identity p { font-size: 12px; margin-top: 4px; }
+  .home-consultant-identity p span { font-size: 11px; }
+  .home-consultant-facts { margin-top: 12px; gap: 6px; }
+  .home-consultant-facts li { gap: 7px; font-size: 12px; line-height: 1.5; }
+  .home-consultant-facts svg { width: 17px; height: 17px; flex-basis: 17px; }
+  .home-consultant-intro { margin: 12px 0 14px; font-size: 13px; line-height: 1.5; }
+  .home-consultant-actions { gap: 8px; }
+  .home-consultants .consultant-contact { min-height: 44px; padding: 8px; gap: 6px; font-size: 12px; }
+  .home-consultants .consultant-contact svg { width: 19px; height: 19px; flex-basis: 19px; }
+}

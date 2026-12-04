@@ -1,0 +1,2563 @@
+/* ============================================================
+   Homepage palette: porcelain + midnight blue
+   Scoped to .home-page so destination, experience and policy
+   pages keep their existing visual systems.
+   ============================================================ */
+
+.home-page {
+  --white: #f7f5ef;
+  --muted: rgba(247, 245, 239, 0.76);
+  --dark: #14283a;
+  --deep-green: #14283a;
+  --deep-green-soft: #203a50;
+  --ink: #22211f;
+  --home-porcelain: #f7f5ef;
+  --home-white: #ffffff;
+  --home-blue: #14283a;
+  --home-blue-hover: #203a50;
+  --home-blue-active: #0e1e2b;
+  --home-ink: #22211f;
+  --home-mist: #dce5e8;
+  --home-brass: #af8751;
+  --home-brass-dark: #75582f;
+  --home-brass-light: #d1b07d;
+  --home-text-secondary: rgba(34, 33, 31, 0.68);
+  --home-text-muted: rgba(34, 33, 31, 0.52);
+  --home-border: rgba(34, 33, 31, 0.18);
+  --home-border-light: rgba(34, 33, 31, 0.1);
+  color: var(--home-ink);
+  background: var(--home-blue);
+}
+
+/* Hero and homepage header */
+.home-page .hero-bg {
+  filter: none;
+}
+
+.home-page .hero-overlay {
+  background: transparent;
+}
+
+@media (min-width: 761px) {
+  .home-page .hero-content {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .home-page .hero-content::before {
+    content: none;
+  }
+
+  .home-page .hero-content > h1 {
+    color: #fffdf8;
+    text-shadow: 0 2px 4px rgba(12, 17, 22, .7), 0 6px 24px rgba(12, 17, 22, .45);
+  }
+
+  .home-page .hero-content .subtitle {
+    color: #e6d3ad;
+    font-weight: 400;
+    text-shadow: 0 1px 3px rgba(12, 17, 22, .85), 0 3px 12px rgba(12, 17, 22, .65);
+  }
+}
+
+.home-page .site-header {
+  background: linear-gradient(180deg, rgba(20, 40, 58, 0.82), rgba(20, 40, 58, 0.1));
+  border-bottom-color: rgba(247, 245, 239, 0.12);
+}
+
+.home-page .site-header.ttc-fixed-header {
+  background: linear-gradient(180deg, rgba(20, 40, 58, 0.995), rgba(14, 30, 43, 0.985)) !important;
+  border-bottom-color: rgba(175, 135, 81, 0.26) !important;
+  box-shadow: 0 10px 28px rgba(14, 30, 43, 0.12);
+}
+
+.home-page .site-header.ttc-fixed-header::after {
+  background: linear-gradient(180deg, rgba(20, 40, 58, 0.2), rgba(20, 40, 58, 0)) !important;
+}
+
+.home-page .nav-links {
+  color: rgba(247, 245, 239, 0.82);
+}
+
+@media (min-width: 761px) {
+  .home-page .site-header .nav-links {
+    gap: clamp(14px, 1.8vw, 26px);
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .home-page #itineraries,
+  .home-page #experiences,
+  .home-page #consultants {
+    scroll-margin-top: 110px;
+  }
+}
+@media (min-width: 1101px) {
+  .home-page .site-header {
+    grid-template-columns: minmax(240px, 288px) minmax(0, 1fr) auto;
+    gap: 28px;
+  }
+}
+
+.home-page .nav-products-menu {
+  color: var(--home-blue);
+  background: var(--home-porcelain);
+  box-shadow: 0 16px 36px rgba(20, 40, 58, 0.18);
+}
+
+.home-page .nav-products-menu a,
+.home-page .nav-products-menu a:hover,
+.home-page .nav-products-menu a:focus-visible {
+  color: var(--home-blue);
+}
+
+.home-page .nav-products-menu a + a {
+  border-top-color: rgba(20, 40, 58, 0.14);
+}
+
+.home-page .nav-products-menu a:hover,
+.home-page .nav-products-menu a:focus-visible {
+  background: rgba(220, 229, 232, 0.72);
+}
+
+.home-page .nav-products-menu small {
+  color: var(--home-text-secondary);
+}
+
+.home-page .nav-cta {
+  color: var(--home-porcelain);
+  border-color: rgba(247, 245, 239, 0.42);
+  background: rgba(20, 40, 58, 0.5);
+}
+
+.home-page .ttc-nav-whatsapp {
+  color: var(--home-brass);
+  border-color: rgba(175, 135, 81, 0.72);
+  background: rgba(175, 135, 81, 0.08);
+}
+
+.home-page .site-header .home-whatsapp-button {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: auto;
+  min-width: 130px;
+  height: 42px;
+  padding: 0 21px 0 15px;
+  border: 1px solid rgba(247, 245, 239, .48);
+  border-radius: 9px;
+  color: var(--home-porcelain);
+  background: rgba(20, 40, 58, .72);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  flex: 0 0 auto;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.home-page .site-header .home-whatsapp-button svg {
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  fill: currentColor;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-page .site-header .home-whatsapp-button::before,
+  .home-page .site-header .home-whatsapp-button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border: 1px solid rgba(255, 226, 148, .9);
+    border-radius: inherit;
+    box-shadow: 0 0 8px rgba(239, 199, 109, .3);
+    opacity: 0;
+    pointer-events: none;
+    animation: home-whatsapp-glow 2.4s linear infinite;
+  }
+  .home-page .site-header .home-whatsapp-button::after {
+    display: none;
+  }
+  @keyframes home-whatsapp-glow {
+    0% { opacity: .78; transform: scale(1); }
+    100% { opacity: 0; transform: scale(1.12, 1.38); }
+  }
+}
+
+.home-page .site-header .home-whatsapp-button:focus-visible {
+  color: var(--home-blue);
+  background: var(--home-porcelain);
+  border-color: var(--home-porcelain);
+  outline: 2px solid var(--home-brass-light);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-page .site-header .home-whatsapp-button:hover {
+    color: var(--home-blue);
+    background: var(--home-porcelain);
+    border-color: var(--home-porcelain);
+    box-shadow: none;
+    transform: none;
+  }
+}
+
+.home-page .hero-content > h1 {
+  color: var(--home-porcelain);
+  text-shadow: 0 2px 4px rgba(12, 17, 22, .72), 0 5px 18px rgba(12, 17, 22, .52);
+}
+
+.home-page .subtitle {
+  color: rgba(247, 245, 239, 0.82);
+}
+
+.home-page .hero-discover span {
+  background: linear-gradient(180deg, rgba(175, 135, 81, 0.36), rgba(175, 135, 81, 0.1));
+  box-shadow: 0 0 12px rgba(175, 135, 81, 0.16);
+}
+
+.home-page .hero-discover span::after {
+  background: linear-gradient(180deg, transparent 0%, #af8751 42%, #d1b07d 58%, transparent 100%);
+  box-shadow: 0 0 10px rgba(175, 135, 81, 0.56);
+}
+
+/* Products */
+.home-page .services-section {
+  color: var(--home-ink);
+  background: var(--home-porcelain);
+}
+
+.home-page .section-heading h2,
+.home-page .destinations-heading h2 {
+  color: var(--home-ink);
+}
+
+.home-page .section-heading p,
+.home-page .destinations-heading p {
+  color: var(--home-text-secondary);
+}
+
+.home-page .product-card {
+  border: 1px solid var(--home-border-light);
+  background: var(--home-white);
+  box-shadow: 0 18px 44px rgba(20, 40, 58, 0.11);
+}
+
+.home-page .product-custom {
+  --custom-cinnabar: #203a50;
+  --custom-cinnabar-deep: #14283a;
+}
+
+.home-page .product-standard .product-head,
+.home-page .product-custom .product-head {
+  background: var(--home-blue);
+}
+
+.home-page .product-standard .product-head::before {
+  background: linear-gradient(90deg, rgba(20, 40, 58, 0.99) 0%, rgba(20, 40, 58, 0.94) 34%, rgba(20, 40, 58, 0.6) 58%, rgba(20, 40, 58, 0.06) 100%);
+}
+
+.home-page .product-custom .product-head::before {
+  background: linear-gradient(90deg, rgba(32, 58, 80, 0.99) 0%, rgba(32, 58, 80, 0.94) 34%, rgba(32, 58, 80, 0.6) 58%, rgba(32, 58, 80, 0.06) 100%);
+}
+
+.home-page .product-sub,
+.home-page .product-custom .product-sub {
+  color: rgba(247, 245, 239, 0.82);
+}
+
+.home-page .product-body {
+  background: var(--home-white);
+}
+
+.home-page .route {
+  border-bottom-color: rgba(20, 40, 58, 0.14);
+}
+
+.home-page .route-pin,
+.home-page .product-custom .route-pin {
+  color: var(--home-brass-light);
+  background: var(--home-blue);
+}
+
+.home-page .route-info b,
+.home-page .route-price b {
+  color: var(--home-ink);
+}
+
+.home-page .route-info > span,
+.home-page .route-price small,
+.home-page .cta-info {
+  color: var(--home-text-secondary);
+}
+
+.home-page .route-price-coming-soon b,
+.home-page .route-tag {
+  color: var(--home-blue);
+  border-color: rgba(175, 135, 81, 0.34);
+  background: rgba(175, 135, 81, 0.12);
+}
+
+.home-page .product-card .btn-solid,
+.home-page .product-custom .btn-solid {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+}
+
+.home-page .product-card .btn-ghost,
+.home-page .product-custom .btn-ghost {
+  color: var(--home-blue);
+  border-color: rgba(20, 40, 58, 0.24);
+  background: transparent;
+}
+
+/* Destinations */
+.home-page .destinations-section {
+  color: var(--home-ink);
+  background: var(--home-porcelain);
+}
+
+.home-page .destination-scroll::before {
+  background: linear-gradient(90deg, #f7f5ef 0%, rgba(247, 245, 239, 0) 100%);
+}
+
+.home-page .destination-scroll::after {
+  background: linear-gradient(270deg, #f7f5ef 0%, rgba(247, 245, 239, 0) 100%);
+}
+
+.home-page .destination-grid {
+  scrollbar-color: rgba(175, 135, 81, 0.72) rgba(20, 40, 58, 0.08);
+}
+
+.home-page .destination-grid::-webkit-scrollbar-track {
+  background: rgba(20, 40, 58, 0.08);
+}
+
+.home-page .destination-grid::-webkit-scrollbar-thumb {
+  background: var(--home-brass);
+}
+
+.home-page .destination-card {
+  background: var(--home-blue);
+  box-shadow: 0 20px 54px rgba(20, 40, 58, 0.16);
+}
+
+.home-page .destination-card::before {
+  background:
+    linear-gradient(180deg, rgba(20, 40, 58, 0.02) 0%, rgba(20, 40, 58, 0.03) 48%, rgba(20, 40, 58, 0.42) 100%),
+    radial-gradient(circle at 50% 48%, rgba(20, 40, 58, 0.01), rgba(20, 40, 58, 0.22));
+}
+
+.home-page .destination-info {
+  background: linear-gradient(180deg, rgba(20, 40, 58, 0) 0%, rgba(20, 40, 58, 0.78) 48%, rgba(14, 30, 43, 0.98) 100%);
+}
+
+.home-page .destination-arrow {
+  border-color: rgba(20, 40, 58, 0.16);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 14px 34px rgba(20, 40, 58, 0.16);
+}
+
+.home-page .destination-arrow::before {
+  border-color: var(--home-blue);
+}
+
+.home-page .destinations-cta a {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+  box-shadow: 0 14px 32px rgba(20, 40, 58, 0.16);
+}
+
+/* Experiences stay light; photography supplies the color. */
+.home-page .experiences-section {
+  color: var(--home-ink);
+  background: var(--home-porcelain);
+}
+
+.home-page .experiences-section::before {
+  display: none;
+}
+
+.home-page .experiences-heading p {
+  color: var(--home-brass-dark);
+}
+
+.home-page .experiences-heading h2 {
+  color: var(--home-ink);
+}
+
+.home-page .experiences-heading span {
+  color: var(--home-text-secondary);
+}
+
+.home-page .experience-card {
+  border-color: rgba(20, 40, 58, 0.16);
+  background: var(--home-blue);
+  box-shadow: 0 24px 64px rgba(20, 40, 58, 0.16);
+}
+
+.home-page .experience-card::before {
+  background:
+    linear-gradient(180deg, rgba(20, 40, 58, 0.02) 0%, rgba(20, 40, 58, 0.04) 46%, rgba(20, 40, 58, 0.88) 100%),
+    linear-gradient(90deg, rgba(20, 40, 58, 0.16), transparent 48%);
+}
+
+.home-page .experience-copy {
+  border-top-color: rgba(175, 135, 81, 0.72);
+}
+
+.home-page .experiences-toggle {
+  color: var(--home-blue);
+  border-color: rgba(20, 40, 58, 0.34);
+  background: var(--home-white);
+}
+
+.home-page .experiences-toggle:hover,
+.home-page .experiences-toggle:focus-visible {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+}
+
+.home-page .experience-filters button {
+  color: var(--home-blue);
+  border-color: rgba(20, 40, 58, 0.18);
+  background: var(--home-white);
+}
+
+.home-page .experience-filters button.is-active {
+  color: var(--home-blue);
+  border-color: var(--home-brass);
+  background: #d1b07d;
+}
+
+/* Reviews */
+.home-page .traveler-reviews {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+}
+
+.home-page .traveler-reviews-kicker,
+.home-page .traveler-review-mark {
+  color: var(--home-brass-light);
+}
+
+.home-page .traveler-reviews-intro h2,
+.home-page .traveler-reviews-score > strong {
+  color: var(--home-porcelain);
+}
+
+.home-page .traveler-reviews-intro > p:not(.traveler-reviews-kicker),
+.home-page .traveler-reviews-source {
+  color: rgba(247, 245, 239, 0.7);
+}
+
+.home-page .traveler-reviews-score {
+  border-left-color: rgba(247, 245, 239, 0.18);
+}
+
+.home-page .traveler-review-card {
+  border-color: rgba(175, 135, 81, 0.42);
+  background: var(--home-white);
+  box-shadow: 0 20px 50px rgba(14, 30, 43, 0.22);
+}
+
+.home-page .traveler-review-card::before {
+  background: rgba(175, 135, 81, 0.1);
+}
+
+.home-page .traveler-review-card blockquote p,
+.home-page .traveler-review-author strong {
+  color: var(--home-ink);
+}
+
+.home-page .traveler-review-author > span {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+}
+
+.home-page .traveler-review-author small {
+  color: var(--home-text-muted);
+}
+
+.home-page .traveler-review-card footer {
+  border-top-color: rgba(20, 40, 58, 0.14);
+}
+
+.home-page .traveler-review-card footer > a {
+  color: var(--home-blue);
+}
+
+/* FAQ */
+.home-page .faq-section {
+  color: var(--home-ink);
+  background: var(--home-porcelain);
+}
+
+@media (min-width: 761px) {
+  .home-page .faq-section {
+    padding-top: clamp(72px, 7vw, 108px);
+    padding-bottom: clamp(72px, 7vw, 108px);
+  }
+}
+
+.home-page .faq-item,
+.home-page .faq-tutorial {
+  border-color: var(--home-border-light);
+  background: var(--home-white);
+  box-shadow: 0 10px 30px rgba(20, 40, 58, 0.06);
+}
+
+.home-page .faq-item[open],
+.home-page .faq-tutorial:hover {
+  border-color: rgba(175, 135, 81, 0.42);
+  box-shadow: 0 14px 38px rgba(20, 40, 58, 0.09);
+}
+
+.home-page .faq-item summary {
+  color: var(--home-blue);
+}
+
+.home-page .faq-item summary::after {
+  color: var(--home-brass);
+  border-color: rgba(175, 135, 81, 0.36);
+  background: var(--home-white);
+}
+
+.home-page .faq-item[open] summary::after,
+.home-page .faq-tutorial-badge {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+}
+
+.home-page .faq-item summary:hover,
+.home-page .faq-tutorial-label {
+  color: var(--home-blue);
+}
+
+.home-page .faq-answer {
+  color: var(--home-text-secondary);
+}
+
+/* About and inquiry form */
+.home-page .about-section {
+  color: var(--home-ink);
+  background: var(--home-mist);
+}
+
+.home-page .about-kicker,
+.home-page .founder-profile > p,
+.home-page .about-social > p,
+.home-page .trust-points span {
+  color: var(--home-brass-dark);
+}
+
+.home-page .about-copy h2,
+.home-page .plan-panel h2 {
+  color: var(--home-ink);
+}
+
+.home-page .about-copy > p:not(.about-kicker),
+.home-page .trust-points p,
+.home-page .form-intro {
+  color: var(--home-text-secondary);
+}
+
+.home-page .about-copy > .about-lead {
+  color: var(--home-ink);
+}
+
+.home-page .founder-profile,
+.home-page .about-social {
+  border-top-color: rgba(20, 40, 58, 0.18);
+}
+
+.home-page .founder-profile-body {
+  background: var(--home-blue);
+  box-shadow: 0 28px 64px rgba(20, 40, 58, 0.18);
+}
+
+.home-page .founder-profile-body::after {
+  border-color: rgba(175, 135, 81, 0.54);
+}
+
+.home-page .founder-portrait::after {
+  background: linear-gradient(180deg, rgba(20, 40, 58, 0.02) 34%, rgba(20, 40, 58, 0.24) 62%, rgba(14, 30, 43, 0.94) 100%);
+}
+
+.home-page .founder-profile figcaption::before,
+.home-page .founder-profile small::before {
+  background: var(--home-brass);
+}
+
+.home-page .founder-profile small {
+  color: #d1b07d;
+}
+
+.home-page .about-social-links a,
+.home-page .trust-points div,
+.home-page .plan-panel {
+  border-color: rgba(20, 40, 58, 0.12);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 16px 42px rgba(20, 40, 58, 0.08);
+}
+
+.home-page .about-social-links a {
+  color: var(--home-text-secondary);
+}
+
+.home-page .about-social-links svg {
+  color: #ffffff;
+  background: var(--home-blue);
+  box-shadow: inset 0 0 0 1px rgba(175, 135, 81, 0.24);
+  filter: none;
+}
+
+.home-page .trip-form span,
+.home-page .whatsapp-field legend {
+  color: rgba(34, 33, 31, 0.78);
+}
+
+.home-page .trip-form input,
+.home-page .trip-form select,
+.home-page .trip-form textarea,
+.home-page .form-date-trigger {
+  color: var(--home-ink);
+  border-color: rgba(34, 33, 31, 0.2);
+  background: var(--home-white);
+}
+
+.home-page .trip-form input::placeholder,
+.home-page .trip-form textarea::placeholder,
+.home-page .trip-form .form-date-value {
+  color: rgba(34, 33, 31, 0.48);
+}
+
+.home-page .trip-form input:focus,
+.home-page .trip-form select:focus,
+.home-page .trip-form textarea:focus,
+.home-page .form-date-trigger:hover,
+.home-page .form-date-trigger:focus-visible,
+.home-page .form-date-control.is-open .form-date-trigger {
+  border-color: var(--home-blue);
+  box-shadow: 0 0 0 4px rgba(20, 40, 58, 0.12);
+}
+
+.home-page .form-calendar {
+  color: var(--home-ink);
+  border-color: rgba(20, 40, 58, 0.22);
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 22px 58px rgba(20, 40, 58, 0.2);
+}
+
+.home-page .form-calendar-header strong {
+  color: var(--home-blue);
+}
+
+.home-page .form-calendar-header button {
+  color: var(--home-blue);
+  border-color: rgba(20, 40, 58, 0.14);
+  background: var(--home-mist);
+}
+
+.home-page .form-calendar-header button:hover,
+.home-page .form-calendar-header button:focus-visible,
+.home-page .form-calendar-grid button.is-selected {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+}
+
+.home-page .form-calendar-grid button:hover,
+.home-page .form-calendar-grid button:focus-visible {
+  color: var(--home-blue);
+  background: rgba(220, 229, 232, 0.9);
+}
+
+.home-page .form-calendar-grid button.is-today {
+  box-shadow: inset 0 0 0 1px var(--home-brass);
+}
+
+.home-page .trip-form > button[type="submit"] {
+  color: var(--home-porcelain);
+  background: var(--home-blue);
+  box-shadow: 0 16px 34px rgba(20, 40, 58, 0.16);
+}
+
+.home-page .form-whatsapp-cta {
+  color: var(--home-blue);
+  border-color: rgba(20, 40, 58, 0.5);
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.home-page .trip-form .form-whatsapp-cta:focus-visible,
+.home-page .trip-form .form-whatsapp-cta:hover {
+  color: #f7f5ef;
+  background: #14283a;
+  border-color: #14283a;
+}
+
+.home-page .trip-form .form-whatsapp-cta:hover span,
+.home-page .trip-form .form-whatsapp-cta:focus-visible span,
+.home-page .trip-form .form-whatsapp-cta:hover svg,
+.home-page .trip-form .form-whatsapp-cta:focus-visible svg {
+  color: #f7f5ef;
+}
+
+.home-page #trip-plan-check .trip-form > button[type="submit"],
+.home-page #trip-plan-check .form-whatsapp-cta {
+  border-radius: 4px;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.home-page #trip-plan-check .trip-form > button[type="submit"]:not(:disabled):hover,
+.home-page #trip-plan-check .trip-form > button[type="submit"]:not(:disabled):focus-visible,
+.home-page #trip-plan-check .form-whatsapp-cta:hover,
+.home-page #trip-plan-check .form-whatsapp-cta:focus-visible {
+  color: #14283a;
+  background: #d1b07d;
+  border-color: #d1b07d;
+  box-shadow: none;
+  transform: none;
+}
+
+.home-page #trip-plan-check .form-whatsapp-cta:hover span,
+.home-page #trip-plan-check .form-whatsapp-cta:focus-visible span,
+.home-page #trip-plan-check .form-whatsapp-cta:hover svg,
+.home-page #trip-plan-check .form-whatsapp-cta:focus-visible svg {
+  color: #14283a;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-page #trip-plan-check .trip-form > button[type="submit"]:not(:disabled):hover {
+    color: #14283a;
+    background: #d1b07d;
+    border-color: #d1b07d;
+    box-shadow: none;
+  }
+}
+
+.home-page .form-contact-divider::before,
+.home-page .form-contact-divider::after {
+  background: rgba(20, 40, 58, 0.14);
+}
+
+.home-page .form-feedback {
+  color: var(--home-porcelain);
+  background: linear-gradient(180deg, rgba(32, 58, 80, 0.94), rgba(20, 40, 58, 0.99));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-page .trip-form > button[type="submit"]:not(:disabled):hover,
+  .home-page .form-whatsapp-cta:hover {
+    color: var(--home-porcelain);
+    border-color: var(--home-blue-hover);
+    background: var(--home-blue-hover);
+    box-shadow: 0 18px 38px rgba(20, 40, 58, 0.2);
+  }
+
+  .home-page .about-social-links a:hover,
+  .home-page .about-social-links a:focus-visible {
+    color: var(--home-blue);
+    border-color: rgba(20, 40, 58, 0.32);
+    background: var(--home-white);
+  }
+
+  .home-page .about-social-links a:hover svg,
+  .home-page .about-social-links a:focus-visible svg {
+    background: var(--home-blue-hover);
+    box-shadow: inset 0 0 0 1px rgba(175, 135, 81, 0.34);
+  }
+}
+
+/* Homepage footer and floating contact */
+.home-page .site-footer {
+  color: rgba(247, 245, 239, 0.72);
+  background: var(--home-blue);
+  border-top-color: rgba(175, 135, 81, 0.3);
+}
+
+.home-page .site-footer::before {
+  opacity: 0.09;
+  background-image:
+    linear-gradient(rgba(247, 245, 239, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(247, 245, 239, 0.08) 1px, transparent 1px);
+}
+
+.home-page .footer-tagline,
+.home-page .footer-navigation a,
+.home-page .footer-feedback-link {
+  color: rgba(247, 245, 239, 0.72);
+}
+
+.home-page .footer-contact-label,
+.home-page .footer-navigation > p,
+.home-page .footer-follow > p,
+.home-page .footer-policies > p,
+.home-page .footer-bottom span {
+  color: var(--home-brass-light);
+}
+
+.home-page .footer-feedback-link svg {
+  color: var(--home-brass);
+  background: rgba(247, 245, 239, 0.06);
+  box-shadow: inset 0 0 0 1px rgba(175, 135, 81, 0.26);
+}
+
+.home-page .footer-bottom {
+  border-top-color: rgba(175, 135, 81, 0.24);
+}
+
+.home-page .footer-bottom p {
+  color: rgba(247, 245, 239, 0.48);
+}
+
+.home-page .footer-bottom a {
+  color: rgba(247, 245, 239, 0.7);
+}
+
+.home-page .ttc-whatsapp-label {
+  color: var(--home-porcelain) !important;
+  background: rgba(20, 40, 58, 0.96) !important;
+}
+
+.home-page .ttc-whatsapp-icon {
+  color: var(--home-porcelain) !important;
+  border-color: rgba(175, 135, 81, 0.76) !important;
+  background: var(--home-blue) !important;
+}
+
+@media (max-width: 560px) {
+  .home-page .product-standard .product-head::before {
+    background: linear-gradient(90deg, rgba(20, 40, 58, 0.98) 0%, rgba(20, 40, 58, 0.9) 38%, rgba(20, 40, 58, 0.18) 68%, rgba(20, 40, 58, 0) 100%);
+  }
+
+  .home-page .product-custom .product-head::before {
+    background: linear-gradient(90deg, rgba(32, 58, 80, 0.98) 0%, rgba(32, 58, 80, 0.9) 38%, rgba(32, 58, 80, 0.18) 68%, rgba(32, 58, 80, 0) 100%);
+  }
+}
+
+/* Analytics banner is injected with inline legacy colors. */
+.home-page #lt-consent-banner {
+  color: var(--home-porcelain) !important;
+  background: var(--home-blue) !important;
+  box-shadow: 0 -8px 30px rgba(20, 40, 58, 0.28) !important;
+}
+
+.home-page #lt-consent-banner .lt-consent-text {
+  color: rgba(247, 245, 239, 0.9) !important;
+}
+
+.home-page #lt-consent-banner .lt-consent-text a {
+  color: #d1b07d !important;
+}
+
+.home-page #lt-consent-banner .lt-consent-accept {
+  color: var(--home-blue) !important;
+  border-color: var(--home-brass) !important;
+  background: var(--home-brass) !important;
+}
+
+.home-page #lt-consent-banner .lt-consent-reject {
+  color: var(--home-porcelain) !important;
+  border-color: rgba(247, 245, 239, 0.45) !important;
+  background: transparent !important;
+}
+
+/* ============================================================
+   Visual cleanup: reduce template-like and editorial styling.
+   ============================================================ */
+
+/* One light surface throughout the content flow. */
+.home-page .services-section,
+.home-page .destinations-section,
+.home-page .experiences-section,
+.home-page .faq-section,
+.home-page .about-section {
+  color: var(--home-ink);
+  background: var(--home-porcelain);
+  border-top: 1px solid var(--home-border-light);
+}
+
+/* Keep the logo and hero title distinctive; make the rest feel like a
+   contemporary service business rather than a travel publication. */
+.home-page .section-heading h2,
+.home-page .destinations-heading h2,
+.home-page .experiences-heading h2,
+.home-page .traveler-reviews-intro h2,
+.home-page .faq-heading h2,
+.home-page .about-copy h2,
+.home-page .plan-panel h2,
+.home-page .product-head h3,
+.home-page .destination-card h3,
+.home-page .experience-copy h3,
+.home-page .founder-profile strong,
+.home-page .traveler-review-card blockquote p {
+  font-family: "Inter", sans-serif;
+  font-weight: 720;
+  letter-spacing: -0.035em;
+  text-transform: none;
+}
+
+.home-page .traveler-review-card blockquote p {
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 620;
+  line-height: 1.5;
+}
+
+.home-page .product-kicker,
+.home-page .experiences-heading p,
+.home-page .traveler-reviews-kicker,
+.home-page .about-kicker,
+.home-page .founder-profile > p,
+.home-page .about-social > p,
+.home-page .footer-contact-label,
+.home-page .footer-navigation > p,
+.home-page .footer-follow > p,
+.home-page .footer-policies > p {
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+
+/* Brighter, more natural photography. */
+.home-page .hero-bg {
+  filter: none;
+}
+
+.home-page .hero-overlay {
+  background: transparent;
+}
+
+.home-page .product-head-image {
+  filter: saturate(0.94) contrast(1.02) brightness(0.98);
+}
+
+.home-page .destination-card img {
+  filter: saturate(0.98) contrast(1.01);
+}
+
+.home-page .experience-card img,
+.home-page .experience-card[data-experience-tone="muted"] img {
+  filter: saturate(0.9) contrast(1.02) brightness(0.92);
+}
+
+.home-page .founder-portrait img {
+  filter: saturate(0.9) contrast(1.02) brightness(0.97);
+}
+
+/* A quiet vertical cue; desktop restores the downward light sweep below. */
+.home-page .hero-discover span {
+  width: 1px;
+  background: rgba(247, 245, 239, 0.58);
+  box-shadow: none;
+}
+
+.home-page .hero-discover span::after {
+  display: none;
+  animation: none;
+}
+
+@media (min-width: 761px) {
+  .home-page .hero-discover span {
+    width: 2px;
+    background: rgba(247, 245, 239, .28);
+  }
+  .home-page .hero-discover span::after {
+    display: block;
+    background: linear-gradient(180deg, transparent, #fffdf8 50%, transparent);
+    box-shadow: none;
+    animation: hero-line-run 1.75s linear infinite;
+  }
+}
+@media (min-width: 761px) and (prefers-reduced-motion: reduce) {
+  .home-page .hero-discover span::after {
+    animation: none;
+    transform: translateY(18px);
+  }
+}
+
+/* Cards use a restrained 6px radius and borders instead of elevation. */
+.home-page .product-card,
+.home-page .traveler-review-card,
+.home-page .plan-panel {
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.home-page .destination-card,
+.home-page .experience-card,
+.home-page .founder-profile-body,
+.home-page .trust-points div,
+.home-page .about-social-links a,
+.home-page .faq-tutorial {
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.home-page .product-card,
+.home-page .plan-panel,
+.home-page .trust-points div,
+.home-page .about-social-links a,
+.home-page .faq-tutorial {
+  border-color: var(--home-border);
+}
+
+.home-page .route-pin {
+  border-radius: 4px;
+}
+
+/* Buttons are functional rectangles, not decorative pills. */
+.home-page .nav-cta,
+.home-page .cta-row .btn,
+.home-page .destinations-cta a,
+.home-page .experiences-toggle,
+.home-page .experience-filters button,
+.home-page .trip-form > button[type="submit"],
+.home-page .form-whatsapp-cta,
+.home-page .form-feedback-whatsapp {
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.home-page #lt-consent-banner .lt-consent-actions button {
+  border-radius: 4px !important;
+}
+
+/* FAQ is a clean disclosure list instead of a stack of floating cards. */
+.home-page .faq-list {
+  gap: 0;
+  border-top: 1px solid var(--home-border);
+}
+
+.home-page .faq-item,
+.home-page .faq-item[open] {
+  border: 0;
+  border-bottom: 1px solid var(--home-border);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.home-page .faq-item summary {
+  padding: 24px 0;
+}
+
+.home-page .faq-item summary::after,
+.home-page .faq-item[open] summary::after {
+  width: 26px;
+  height: 26px;
+  color: var(--home-blue);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.home-page .faq-answer {
+  padding: 0 0 24px;
+}
+
+/* The form remains legible without looking like a floating app panel. */
+.home-page .plan-panel {
+  background: var(--home-white);
+}
+
+.home-page .trip-form input,
+.home-page .trip-form select,
+.home-page .trip-form textarea,
+.home-page .form-date-trigger,
+.home-page .form-calendar {
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.home-page .form-calendar-header button,
+.home-page .form-calendar-grid button {
+  border-radius: 4px;
+}
+
+/* Remove the footer's decorative grid; content and hierarchy are enough. */
+.home-page .site-footer::before {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-page .product-card .btn-solid:hover,
+  .home-page .destinations-cta a:hover,
+  .home-page .trip-form > button[type="submit"]:not(:disabled):hover,
+  .home-page .form-whatsapp-cta:hover {
+    color: var(--home-porcelain);
+    background: var(--home-blue-hover);
+    box-shadow: none;
+    transform: translateY(-1px);
+  }
+
+  .home-page .faq-tutorial:hover,
+  .home-page .about-social-links a:hover,
+  .home-page .about-social-links a:focus-visible {
+    box-shadow: none;
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 760px) {
+  .home-page {
+    overflow-x: clip;
+  }
+
+  .home-page .site-header {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .home-page .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 10.5px;
+  }
+
+  .home-page .hero-content > h1 {
+    max-width: 100%;
+    font-size: clamp(34px, 9.7vw, 40px);
+    line-height: 1.04;
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  .home-page .hero-content > h1 span {
+    max-width: 100%;
+    white-space: nowrap;
+  }
+
+  .home-page .subtitle {
+    width: min(310px, 100%);
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  .home-page main h2 {
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  .home-page .faq-item summary {
+    padding: 20px 0;
+  }
+
+  .home-page .faq-answer {
+    padding: 0 0 20px;
+  }
+}
+
+/* Homepage overview: retain useful paths without turning the page into a catalogue. */
+.home-page .home-overview-section,
+.home-page .home-route-section,
+.home-page .home-experience-section {
+  padding: clamp(84px, 8vw, 124px) clamp(18px, 5vw, 72px);
+  background: var(--home-porcelain);
+}
+
+.home-page .home-overview,
+.home-page .home-route-layout,
+.home-page .home-experience-statement {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.home-page .home-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(48px, 8vw, 110px);
+  align-items: end;
+}
+
+.home-page .home-overview > *,
+.home-page .home-route-copy {
+  min-width: 0;
+}
+
+.home-page .home-overview-label {
+  margin: 0 0 18px;
+  color: var(--home-brass-deep);
+  font: 720 13px/1.2 Inter, sans-serif;
+  letter-spacing: 0.055em;
+}
+
+.home-page .home-overview h2,
+.home-page .home-route-copy h2,
+.home-page .home-experience-statement h2 {
+  margin: 0;
+  color: var(--home-ink);
+  font-family: Inter, sans-serif;
+  /* Override the legacy title-fitting script used by the former card sections. */
+  font-size: clamp(38px, 4.8vw, 66px) !important;
+  font-weight: 720;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.home-page .home-overview-copy > p,
+.home-page .home-route-copy > p:not(.home-overview-label),
+.home-page .home-experience-statement > p:not(.home-overview-label) {
+  margin: 0;
+  color: var(--home-secondary);
+  font-size: clamp(17px, 1.6vw, 20px);
+  line-height: 1.65;
+}
+
+.home-page .home-text-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 30px;
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid var(--home-line);
+}
+
+.home-page .home-text-links a,
+.home-page .home-inline-action {
+  color: var(--home-blue);
+  font-size: 15px;
+  font-weight: 760;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.home-page .home-route-section {
+  padding-top: 0;
+}
+
+.home-page .home-route-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  gap: clamp(40px, 6vw, 84px);
+  align-items: center;
+}
+
+.home-page .home-route-layout picture {
+  display: block;
+  min-width: 0;
+}
+
+.home-page .home-route-layout img {
+  display: block;
+  width: 100%;
+  height: clamp(390px, 45vw, 590px);
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.home-page .home-route-copy h2 {
+  font-size: clamp(36px, 4vw, 58px) !important;
+}
+
+.home-page .home-route-copy > p:not(.home-overview-label) {
+  margin-top: 28px;
+}
+
+.home-page .home-route-copy .home-inline-action,
+.home-page .home-experience-statement .home-inline-action {
+  display: inline-block;
+  margin-top: 28px;
+}
+
+.home-page .home-experience-section {
+  padding-top: clamp(76px, 7vw, 108px);
+  padding-bottom: clamp(90px, 9vw, 136px);
+  border-top: 1px solid var(--home-line);
+}
+
+.home-page .home-experience-statement {
+  padding-left: clamp(0px, 7vw, 96px);
+}
+
+.home-page .home-experience-statement h2 {
+  max-width: 14ch;
+}
+
+.home-page .home-experience-statement > p:not(.home-overview-label) {
+  max-width: 650px;
+  margin-top: 30px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-page .home-text-links a:hover,
+  .home-page .home-inline-action:hover {
+    color: var(--home-blue-hover);
+  }
+}
+
+@media (max-width: 760px) {
+  .home-page .home-overview-section,
+  .home-page .home-route-section,
+  .home-page .home-experience-section {
+    padding: 68px 18px;
+  }
+
+  .home-page .home-overview,
+  .home-page .home-route-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .home-page .home-overview h2,
+  .home-page .home-route-copy h2,
+  .home-page .home-experience-statement h2 {
+    font-size: clamp(34px, 10.5vw, 45px) !important;
+  }
+
+  .home-page .home-text-links {
+    display: grid;
+    gap: 18px;
+  }
+
+  .home-page .home-route-section {
+    padding-top: 0;
+  }
+
+  .home-page .home-route-layout img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .home-page .home-experience-statement {
+    padding-left: 0;
+  }
+}
+
+/* Service promises and featured routes directly below the hero. */
+.home-page .home-promises,
+.home-page .home-featured-routes {
+  color: var(--home-ink);
+  background: var(--home-porcelain);
+}
+
+.home-page .home-promises {
+  padding: clamp(48px, 5vw, 72px) clamp(18px, 5vw, 72px);
+  scroll-margin-top: 88px;
+}
+
+.home-page .home-promises-grid {
+  width: min(1310px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.home-page .home-promise {
+  min-width: 0;
+  padding: 4px clamp(28px, 3.2vw, 52px) 2px;
+}
+
+.home-page .home-promise:first-child {
+  padding-left: 0;
+}
+
+.home-page .home-promise:last-child {
+  padding-right: 0;
+}
+
+.home-page .home-promise + .home-promise {
+  border-left: 1px solid var(--home-border);
+}
+
+.home-page .home-promise h3 {
+  max-width: 12ch;
+  margin: 0;
+  color: var(--home-blue);
+  font-family: Inter, sans-serif;
+  font-size: clamp(22px, 2vw, 30px);
+  font-weight: 720;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.home-page .home-promise p {
+  max-width: 28ch;
+  margin: 22px 0 0;
+  color: var(--home-text-secondary);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.home-page .home-featured-routes {
+  padding: clamp(52px, 6vw, 88px) clamp(18px, 5vw, 72px) clamp(84px, 9vw, 132px);
+  border-top: 1px solid var(--home-border-light);
+}
+
+.home-page .home-featured-routes-inner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.home-page .home-featured-routes-heading {
+  margin-bottom: 34px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.home-page .home-featured-routes-heading .home-overview-label {
+  margin-bottom: 12px;
+  color: var(--home-brass-dark);
+}
+
+.home-page .home-featured-routes-heading h2 {
+  margin: 0;
+  color: var(--home-blue);
+  font-family: Inter, sans-serif;
+  font-size: clamp(38px, 4vw, 58px) !important;
+  font-weight: 720;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  white-space: normal;
+}
+
+.home-page .home-featured-routes-heading > a {
+  flex: 0 0 auto;
+  color: var(--home-blue);
+  font-size: 15px;
+  font-weight: 760;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.home-page .home-route-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 18px;
+}
+
+.home-page .home-itinerary-card-stack {
+  min-width: 0;
+  height: 560px;
+  display: grid;
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.home-page .home-itinerary-card {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  display: grid;
+  border: 1px solid var(--home-border-light);
+  border-radius: 4px;
+  background: var(--home-porcelain);
+  color: var(--home-blue);
+  text-decoration: none;
+  isolation: isolate;
+}
+
+.home-page .home-itinerary-card-main {
+  height: 560px;
+  grid-template-rows: minmax(0, 1.68fr) minmax(0, 1fr);
+}
+
+.home-page .home-itinerary-card-small {
+  height: 100%;
+  grid-template-columns: minmax(210px, 0.42fr) minmax(0, 0.58fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.home-page .home-itinerary-card > img {
+  position: static;
+  z-index: auto;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.home-page .home-itinerary-shade {
+  display: none;
+}
+
+.home-page .home-itinerary-code {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 7px 9px;
+  border: 1px solid rgba(247, 245, 239, 0.28);
+  border-radius: 3px;
+  color: var(--home-porcelain);
+  background: rgba(14, 30, 43, 0.44);
+  font-size: 11px;
+  font-weight: 780;
+  letter-spacing: 0.075em;
+  backdrop-filter: blur(6px);
+}
+
+.home-page .home-itinerary-medal {
+  --medal-light: #f1f4f6;
+  --medal-tone: #d9dfe4;
+  --medal-dark: #858f98;
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  width: 34px;
+  height: 42px;
+}
+
+.home-page .home-itinerary-medal.is-pvt {
+  --medal-light: #f2d79e;
+  --medal-tone: #d1a85e;
+  --medal-dark: #8d6527;
+}
+
+.home-page .home-itinerary-medal::before {
+  content: "";
+  position: absolute;
+  right: 6px;
+  bottom: 0;
+  left: 6px;
+  height: 22px;
+  background: linear-gradient(90deg, var(--medal-dark), var(--medal-tone) 50%, var(--medal-dark));
+  clip-path: polygon(0 0, 100% 0, 82% 100%, 50% 72%, 18% 100%);
+}
+
+.home-page .home-itinerary-medal > span {
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--medal-light);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, var(--medal-light), var(--medal-tone) 48%, var(--medal-dark));
+  box-shadow: inset 0 0 0 3px rgb(255 255 255 / 0.2);
+}
+
+.home-page .home-itinerary-medal > span::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgb(20 40 58 / 0.34);
+  border-radius: 50%;
+}
+
+.home-page .home-itinerary-copy {
+  position: static;
+  min-width: 0;
+  padding: 24px 28px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.home-page .home-itinerary-days {
+  display: block;
+  width: fit-content;
+  margin-bottom: 10px;
+  padding: 6px 9px;
+  border-radius: 3px;
+  color: var(--home-blue);
+  background: var(--home-mist);
+  font-size: 11px;
+  font-weight: 780;
+  line-height: 1;
+  letter-spacing: 0.035em;
+}
+
+.home-page .home-itinerary-copy > strong {
+  display: block;
+  max-width: 18ch;
+  color: var(--home-blue);
+  font-family: Inter, sans-serif;
+  font-size: clamp(27px, 3.2vw, 48px);
+  font-weight: 720;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.home-page .home-itinerary-card-small .home-itinerary-copy {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 52px 18px 14px;
+}
+
+.home-page .home-itinerary-card-small .home-itinerary-copy > strong {
+  font-size: clamp(20px, 1.75vw, 26px);
+  line-height: 1.04;
+}
+
+.home-page .home-itinerary-highlights {
+  max-width: 52ch;
+  margin-top: 10px;
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--home-text-secondary);
+  font-size: 14px;
+  font-weight: 540;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.home-page .home-itinerary-action {
+  width: fit-content;
+  min-height: 0;
+  margin-top: auto;
+  padding: 13px 0 0;
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  border-radius: 0;
+  color: var(--home-blue);
+  background: transparent;
+  font-size: 12px;
+  font-weight: 780;
+  line-height: 1;
+}
+
+.home-page .home-itinerary-card-small .home-itinerary-code {
+  top: 15px;
+  left: calc(42% + 18px);
+  padding: 0;
+  border: 0;
+  color: var(--home-text-muted);
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.home-page .home-itinerary-card-small .home-itinerary-medal {
+  top: 10px;
+  right: 14px;
+  transform: scale(0.76);
+  transform-origin: top right;
+}
+
+.home-page .home-itinerary-card-small .home-itinerary-days {
+  margin-bottom: 7px;
+  padding: 5px 7px;
+  font-size: 10px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-page .home-itinerary-card:hover > img {
+    transform: scale(1.025);
+  }
+
+  .home-page .home-itinerary-card:hover .home-itinerary-action {
+    color: var(--home-blue-hover);
+  }
+
+  .home-page .home-featured-routes-heading > a:hover {
+    color: var(--home-blue-hover);
+  }
+}
+
+@media (max-width: 940px) {
+  .home-page .home-promises-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-page .home-promise {
+    padding: 30px 34px;
+  }
+
+  .home-page .home-promise:first-child,
+  .home-page .home-promise:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .home-page .home-promise:nth-child(2),
+  .home-page .home-promise:last-child {
+    padding-right: 0;
+  }
+
+  .home-page .home-promise:nth-child(3) {
+    border-left: 0;
+  }
+
+  .home-page .home-promise:nth-child(n + 3) {
+    border-top: 1px solid var(--home-border);
+  }
+
+  .home-page .home-route-cards {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .home-page .home-promises {
+    padding: 38px 18px 42px;
+  }
+
+  .home-page .home-promise {
+    padding: 24px 20px;
+  }
+
+  .home-page .home-promise h3 {
+    font-size: clamp(19px, 5.8vw, 24px);
+  }
+
+  .home-page .home-promise p {
+    margin-top: 14px;
+    font-size: 13px;
+    line-height: 1.48;
+  }
+
+  .home-page .home-featured-routes {
+    padding: 58px 18px 76px;
+  }
+
+  .home-page .home-featured-routes-heading {
+    margin-bottom: 26px;
+    align-items: end;
+  }
+
+  .home-page .home-featured-routes-heading h2 {
+    font-size: clamp(34px, 10vw, 43px) !important;
+  }
+
+  .home-page .home-featured-routes-heading > a {
+    margin-bottom: 3px;
+    font-size: 13px;
+  }
+
+  .home-page .home-route-cards,
+  .home-page .home-itinerary-card-stack {
+    display: grid;
+    height: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    gap: 14px;
+  }
+
+  .home-page .home-itinerary-card-main {
+    height: auto;
+    grid-template-rows: 230px auto;
+  }
+
+  .home-page .home-itinerary-card-small {
+    height: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: 158px auto;
+  }
+
+  .home-page .home-itinerary-copy,
+  .home-page .home-itinerary-card-small .home-itinerary-copy {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 20px;
+  }
+
+  .home-page .home-itinerary-copy > strong,
+  .home-page .home-itinerary-card-small .home-itinerary-copy > strong {
+    font-size: clamp(26px, 8vw, 34px);
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-copy > strong {
+    font-size: clamp(24px, 7.2vw, 30px);
+  }
+
+  .home-page .home-itinerary-code {
+    top: 16px;
+    left: 16px;
+    padding: 7px 9px;
+    border: 1px solid rgba(247, 245, 239, 0.28);
+    color: var(--home-porcelain);
+    background: rgba(14, 30, 43, 0.44);
+    backdrop-filter: blur(6px);
+  }
+
+  .home-page .home-itinerary-medal {
+    top: 14px;
+    right: 16px;
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-code {
+    top: 16px;
+    left: 16px;
+    padding: 7px 9px;
+    border: 1px solid rgba(247, 245, 239, 0.28);
+    color: var(--home-porcelain);
+    background: rgba(14, 30, 43, 0.44);
+    backdrop-filter: blur(6px);
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-medal {
+    top: 14px;
+    right: 16px;
+    transform: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .home-page .home-featured-routes-heading {
+    display: block;
+  }
+
+  .home-page .home-featured-routes-heading > a {
+    display: inline-block;
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 340px) {
+  .home-page .home-promises-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page .home-promise,
+  .home-page .home-promise:first-child,
+  .home-page .home-promise:nth-child(2),
+  .home-page .home-promise:nth-child(3),
+  .home-page .home-promise:last-child {
+    padding: 22px 0;
+    border-left: 0;
+  }
+
+  .home-page .home-promise:first-child {
+    padding-top: 0;
+  }
+
+  .home-page .home-promise + .home-promise {
+    border-top: 1px solid var(--home-border);
+  }
+}
+
+.home-page .home-itinerary-card.is-coming-soon { display: none; }
+.home-page .home-itinerary-destination { display: none; }
+
+/* Desktop-only refinement. Mobile cards remain unchanged until the desktop pass is complete. */
+.home-page .home-promise-icon { display: none; }
+@media (min-width: 761px) {
+  /* Tabler outline icons share one stroke weight and size. */
+  .home-page .home-promise-icon {
+    display: block;
+    width: 26px;
+    height: 26px;
+    margin: 0 auto 16px;
+    color: var(--home-blue);
+  }
+  .home-page .home-featured-routes {
+    padding-top: clamp(32px, 3vw, 44px);
+    padding-bottom: 48px;
+  }
+
+  .home-page .home-promises {
+    padding-top: 38px;
+    padding-bottom: 38px;
+  }
+
+  .home-page .home-promise {
+    text-align: center;
+    padding-right: clamp(20px, 2.4vw, 38px);
+    padding-left: clamp(20px, 2.4vw, 38px);
+  }
+
+  .home-page .home-promise h3 {
+    max-width: none;
+    font-size: clamp(20px, 1.8vw, 26px);
+    line-height: 1.12;
+    text-wrap: initial;
+  }
+
+  .home-page .home-promise h3 > span {
+    display: block;
+    white-space: nowrap;
+  }
+
+  .home-page .home-promise p {
+    margin: 13px auto 0;
+    max-width: 30ch;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .home-page .home-featured-routes-inner {
+    width: min(1180px, 100%);
+  }
+
+  .home-page .home-route-cards {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  .home-page .home-itinerary-card-main {
+    height: 400px;
+    display: block;
+  }
+
+  .home-page .home-itinerary-card-main > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .home-page .home-itinerary-card-main .home-itinerary-copy {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    padding: 24px 28px;
+    display: block;
+    border: 0;
+    border-radius: 0;
+    color: var(--home-porcelain);
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .home-page .home-itinerary-card-main::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 24% 0 0;
+    pointer-events: none;
+    background: linear-gradient(to top, rgba(14, 30, 43, 0.92), rgba(14, 30, 43, 0.36) 60%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    mask-image: linear-gradient(to top, #fff 0%, rgba(255,255,255,.86) 35%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to top, #fff 0%, rgba(255,255,255,.86) 35%, transparent 100%);
+  }
+
+  .home-page .home-itinerary-card-main .home-itinerary-copy {
+    z-index: 2;
+  }
+
+  .home-page .home-itinerary-card-main .home-itinerary-copy > strong {
+    color: var(--home-porcelain);
+    font-size: clamp(31px, 2.8vw, 40px);
+  }
+
+  .home-page .home-itinerary-card-main .home-itinerary-highlights {
+    margin-top: 7px;
+    color: rgba(247, 245, 239, 0.8);
+    font-size: 13px;
+  }
+
+  .home-page .home-itinerary-card-main .home-itinerary-action {
+    margin-top: 12px;
+    color: var(--home-porcelain);
+  }
+
+  .home-page .home-itinerary-card-stack {
+    height: 400px;
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    gap: 0;
+  }
+
+  .home-page .home-itinerary-card-small {
+    grid-template-columns: 160px minmax(0, 1fr);
+    padding: 13px 0;
+    border: 0;
+    border-bottom: 1px solid var(--home-border);
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  .home-page .home-itinerary-card-small:first-child {
+    padding-top: 0;
+  }
+
+  .home-page .home-itinerary-card-small:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .home-page .home-itinerary-card-small > img {
+    border-radius: 3px;
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-copy {
+    padding: 25px 36px 0 20px;
+    justify-content: center;
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-copy > strong {
+    font-size: clamp(18px, 1.55vw, 22px);
+    line-height: 1.02;
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-code {
+    top: 20px;
+    left: 180px;
+    font-size: 9px;
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-days {
+    position: absolute;
+    top: 17px;
+    left: 265px;
+    margin: 0;
+    padding: 4px 6px;
+    font-size: 9px;
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-medal {
+    top: 16px;
+    right: 0;
+    transform: scale(0.62);
+  }
+
+  .home-page .home-itinerary-card-small .home-itinerary-action {
+    margin-top: 10px;
+    padding-top: 0;
+    font-size: 11px;
+  }
+
+  .home-page .home-itinerary-card-small:first-child .home-itinerary-code {
+    top: 7px;
+  }
+
+  .home-page .home-itinerary-card-small:first-child .home-itinerary-days {
+    top: 4px;
+  }
+
+  .home-page .home-itinerary-card-small:first-child .home-itinerary-medal {
+    top: 3px;
+  }
+
+  .home-page .home-itinerary-days {
+    color: #fff8f3;
+    background: #a94742;
+  }
+
+  .home-page .home-itinerary-card.is-std::after {
+    display: none;
+  }
+
+  .home-page .home-itinerary-code,
+  .home-page .home-itinerary-medal {
+    z-index: 2;
+  }
+}
+
+@media (min-width: 761px) {
+  .home-page .home-route-cards {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 28px;
+  }
+  .home-page .home-itinerary-card-main { height: 400px; }
+  .home-page .home-itinerary-card.is-coming-soon { display: grid; }
+  .home-page .home-itinerary-card-stack {
+    height: 400px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+  }
+  .home-page .home-itinerary-card-small,
+  .home-page .home-itinerary-card-small:first-child,
+  .home-page .home-itinerary-card-small:last-child {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 108px minmax(0, 1fr);
+    padding: 0;
+    border: 1px solid var(--home-border);
+    overflow: hidden;
+    border-radius: 3px;
+  }
+  .home-page .home-itinerary-card-small .home-itinerary-copy {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 10px 12px;
+    justify-content: flex-start;
+  }
+  .home-page .home-itinerary-card-small .home-itinerary-copy > strong {
+    max-width: none;
+    padding-right: 2px;
+    font-size: 18px;
+    line-height: 1.12;
+    text-wrap: initial;
+  }
+  .home-page .home-itinerary-card-small .home-itinerary-code,
+  .home-page .home-itinerary-card-small:first-child .home-itinerary-code {
+    top: 8px;
+    left: 8px;
+    padding: 5px 6px;
+    color: var(--home-porcelain);
+    background: rgba(14, 30, 43, .65);
+    font-size: 9px;
+  }
+  .home-page .home-itinerary-card-small .home-itinerary-days,
+  .home-page .home-itinerary-card-small:first-child .home-itinerary-days {
+    top: 82px;
+    left: 8px;
+    padding: 5px 7px;
+  }
+  .home-page .home-itinerary-card-small .home-itinerary-medal,
+  .home-page .home-itinerary-card-small:first-child .home-itinerary-medal {
+    top: 6px;
+    right: 8px;
+    transform: scale(.65);
+  }
+  .home-page .home-itinerary-card-small .home-itinerary-action {
+    display: inline-flex;
+    margin-top: auto;
+    padding-top: 7px;
+    font-size: 11px;
+    line-height: 1.1;
+  }
+  .home-page .home-itinerary-status {
+    margin-top: auto;
+    padding-top: 7px;
+    color: var(--home-text-muted);
+    font-size: 11px;
+    line-height: 1.2;
+  }
+  .home-page .home-itinerary-card-main:hover .home-itinerary-action,
+  .home-page .home-itinerary-card-main:focus-visible .home-itinerary-action {
+    color: var(--home-porcelain);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+  .home-page a.home-itinerary-card-small:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+  .home-page .home-itinerary-card.is-coming-soon:hover > img { transform: none; }
+  .home-page .home-itinerary-card-stack > :nth-child(n + 5) { display: none; }
+  .home-page .home-itinerary-card,
+  .home-page .home-itinerary-card-small,
+  .home-page .home-itinerary-card-small:first-child,
+  .home-page .home-itinerary-card-small:last-child {
+    border-radius: 7px;
+  }
+  .home-page .home-itinerary-destination {
+    display: block;
+    margin-top: 5px;
+    color: var(--home-text-secondary);
+    font-size: 11px;
+    line-height: 1.3;
+  }
+  .home-page .home-itinerary-card-main .home-itinerary-destination {
+    color: rgba(247, 245, 239, .82);
+    font-size: 13px;
+  }
+  .home-page .home-itinerary-card-main .home-itinerary-days {
+    padding: 8px 11px;
+    font-size: 13px;
+  }
+
+  .home-page .home-featured-routes-inner {
+    display: grid;
+  }
+  .home-page .home-featured-routes-heading {
+    display: contents;
+  }
+  .home-page .home-featured-routes-heading > div {
+    order: 0;
+    margin-bottom: 34px;
+  }
+  .home-page .home-route-cards { order: 1; }
+  .home-page .home-featured-routes-heading > a {
+    order: 2;
+    justify-self: center;
+    margin-top: 48px;
+  }
+  .home-page .home-itinerary-card .home-itinerary-action {
+    border-bottom: 0;
+    text-decoration: none;
+    transition: color 180ms ease;
+  }
+  .home-page .home-itinerary-card:hover .home-itinerary-action,
+  .home-page .home-itinerary-card:focus-visible .home-itinerary-action {
+    text-decoration: none;
+    transform: translateY(-2px);
+  }
+  .home-page a.home-itinerary-card-small:hover strong {
+    text-decoration: none;
+  }
+}
+
+.home-route-countdown,
+.home-route-rotation-toggle { display: none; }
+
+@media (min-width: 761px) {
+  .home-page .home-featured-routes-heading > a {
+    text-decoration: none;
+  }
+  .home-page .home-route-countdown {
+    order: 4;
+    display: block;
+    position: relative;
+    left: 50%;
+    width: 100vw;
+    height: 1px;
+    margin-top: 18px;
+    margin-left: -50vw;
+    background: var(--home-border-light);
+    overflow: hidden;
+  }
+  .home-route-countdown > span {
+    display: block;
+    height: 100%;
+    background: var(--home-blue);
+    transform-origin: center;
+    animation: home-route-countdown 8s linear forwards;
+  }
+  .home-route-countdown.is-paused > span { animation-play-state: paused; }
+  .home-page .home-route-rotation-toggle {
+    order: 3;
+    display: block;
+    justify-self: center;
+    margin-top: 8px;
+    padding: 4px 8px;
+    border: 0;
+    background: transparent;
+    color: var(--home-text-secondary);
+    font: inherit;
+    font-size: 11px;
+    cursor: pointer;
+  }
+  @keyframes home-route-countdown { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+}
+
+@media (min-width: 761px) and (prefers-reduced-motion: reduce) {
+  .home-page .home-itinerary-card .home-itinerary-action {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Equal image cards: six on wide desktop, four on compact desktop. */
+@media (min-width: 761px) {
+  .home-page .home-journey-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+  .home-page .home-journey-grid .home-itinerary-card-stack {
+    display: contents;
+  }
+  .home-page .home-journey-grid .home-itinerary-card {
+    display: block;
+    position: relative;
+    height: 360px;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: 7px;
+    background: var(--home-blue);
+    isolation: isolate;
+  }
+  .home-page .home-journey-grid .home-itinerary-card-stack > :nth-child(n + 6) { display: none; }
+  .home-page .home-journey-grid .home-itinerary-card > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+  .home-page .home-journey-grid .home-itinerary-card::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 24% 0 0;
+    pointer-events: none;
+    background: linear-gradient(to top, rgba(14,30,43,.94), rgba(14,30,43,.36) 60%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    mask-image: linear-gradient(to top, #fff, rgba(255,255,255,.86) 35%, transparent);
+    -webkit-mask-image: linear-gradient(to top, #fff, rgba(255,255,255,.86) 35%, transparent);
+  }
+  .home-page .home-journey-grid .home-itinerary-card .home-itinerary-copy {
+    position: absolute;
+    z-index: 2;
+    inset: auto 0 0;
+    display: block;
+    padding: 24px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+  }
+  .home-page .home-journey-grid .home-itinerary-card .home-itinerary-copy > strong {
+    color: var(--home-porcelain);
+    font-size: clamp(26px, 2.3vw, 34px);
+    line-height: 1.04;
+    letter-spacing: -.035em;
+    text-wrap: balance;
+    max-width: 19ch;
+  }
+  .home-page .home-journey-grid .home-itinerary-card .home-itinerary-days {
+    position: static;
+    width: fit-content;
+    display: block;
+    margin: 0 0 12px;
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+  .home-page .home-journey-grid .home-itinerary-card .home-itinerary-code {
+    top: 18px;
+    left: 18px;
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+  .home-page .home-journey-grid .home-itinerary-card .home-itinerary-medal {
+    top: 16px;
+    right: 18px;
+    transform: scale(.85);
+  }
+  .home-page .home-journey-grid .home-itinerary-destination,
+  .home-page .home-journey-grid .home-itinerary-highlights {
+    color: rgba(247,245,239,.82);
+    font-size: 12px;
+  }
+  .home-page .home-journey-grid .home-itinerary-card .home-itinerary-action,
+  .home-page .home-journey-grid .home-itinerary-card .home-itinerary-status {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 0;
+    color: var(--home-porcelain);
+    font-size: 12px;
+  }
+  .home-page .home-journey-grid .home-itinerary-card:hover .home-itinerary-action {
+    color: var(--home-porcelain);
+  }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .home-page .home-journey-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-page .home-journey-grid .home-itinerary-card-stack > :nth-child(n + 4) { display: none; }
+}
+
+.home-page .home-grid-highlights { display: none; }
+.home-city-controls,
+.home-city-dots { display: none; }
+.home-page .home-city-gallery { touch-action: pan-y; overflow: hidden; }
+@media (min-width: 761px) {
+  .home-page .home-city-gallery {
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+    cursor: default;
+    touch-action: pan-y;
+  }
+  .home-page #destinations { scroll-margin-top: 110px; }
+  .home-page .home-city-gallery:active { cursor: default; }
+  .home-page .home-city-gallery picture { display: block; }
+  .home-page .home-city-gallery img { border-radius: 0; user-select: none; }
+  .home-page .home-city-controls {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    right: 16px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--home-porcelain);
+    pointer-events: none;
+  }
+  .home-page .home-city-controls button {
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--home-porcelain);
+    font-size: 34px;
+    text-shadow: 0 2px 7px rgba(12,17,22,.85);
+    cursor: pointer;
+    pointer-events: auto;
+  }
+  .home-page .home-city-controls button:hover { color: var(--home-brass-light); }
+  .home-page .home-city-position { display: none; }
+  .home-page .home-city-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  .home-page .home-city-dots button {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: 1px solid rgba(247,245,239,.9);
+    border-radius: 50%;
+    background: rgba(20,40,58,.45);
+    box-shadow: 0 1px 4px rgba(12,17,22,.3);
+    cursor: pointer;
+  }
+  .home-page .home-city-dots button[aria-pressed="true"] { background: var(--home-porcelain); }
+  .home-page .home-route-copy { overflow: hidden; padding: 6px 0; }
+  .home-page .home-route-copy > h2 {
+    margin-bottom: 44px;
+    color: var(--home-blue);
+    font-size: clamp(38px, 4vw, 58px) !important;
+    line-height: 1;
+    letter-spacing: -.045em;
+  }
+  .home-page .home-route-copy > .home-city-kicker {
+    margin: 0 0 12px;
+    color: var(--home-brass-dark);
+    font: 720 13px/1.2 Inter, sans-serif;
+    letter-spacing: .055em;
+  }
+  .home-page .home-city-description h3 {
+    margin: 0 0 22px;
+    font: 700 clamp(40px, 4.2vw, 62px)/1.04 Inter, sans-serif;
+    letter-spacing: -.045em;
+    color: var(--home-blue);
+  }
+  .home-page .home-city-description p {
+    margin: 0;
+    color: var(--home-text-secondary);
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .home-page .home-city-description { min-height: 330px; }
+}
+@media (min-width: 761px) {
+  .home-page .home-journey-grid .home-grid-highlights {
+    display: -webkit-box;
+  }
+  .home-page .home-featured-routes-heading > a {
+    padding-bottom: 7px;
+    border-bottom: 1px solid currentColor;
+    transition: transform 180ms ease;
+  }
+  .home-page .home-journey-grid .home-itinerary-card:hover .home-itinerary-action,
+  .home-page .home-journey-grid .home-itinerary-card:focus-visible .home-itinerary-action {
+    transform: none;
+  }
+}
+@media (min-width: 761px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home-page .home-journey-grid a.home-itinerary-card:hover > img { transform: scale(1.02); }
+  .home-page .home-featured-routes-heading > a:hover { transform: none; }
+}
+
+@media (min-width: 761px) and (hover: hover) and (pointer: fine) {
+  .home-page .home-featured-routes-heading > a:hover {
+    color: var(--home-brass-dark);
+    transform: none;
+  }
+  .home-page .home-journey-grid a.home-itinerary-card:hover .home-itinerary-action {
+    color: var(--home-brass-light);
+  }
+}
+
+/* Subtle feedback, with the existing card geometry and carousel layout intact. */
+.home-page #destinations .home-city-gallery picture { position: relative; }
+.home-page #destinations .home-city-gallery picture > img.home-city-incoming {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  pointer-events: none;
+}
+.home-city-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.home-page .home-journey-grid a.home-itinerary-card {
+  transition: box-shadow 220ms ease, border-color 220ms ease, transform 160ms ease;
+}
+.home-page .home-journey-grid a.home-itinerary-card:focus-visible {
+  outline: 2px solid var(--home-brass-dark); outline-offset: 4px;
+}
+.home-page .home-city-controls button:focus-visible,
+.home-page .home-city-dots button:focus-visible { outline: 2px solid #fffdf8; outline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .home-page #itineraries .home-journey-grid a.home-itinerary-card:hover > img { transform: scale(1.03); }
+  .home-page .home-journey-grid a.home-itinerary-card:hover {
+    border-color: var(--home-brass); box-shadow: 0 8px 24px rgba(20,40,58,.12);
+  }
+  .home-page #itineraries .home-journey-grid a.home-itinerary-card:hover .home-itinerary-action { transform: translateX(3px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-page .home-journey-grid a.home-itinerary-card:active { transform: scale(.992); }
+  .home-page .home-city-controls button:active { transform: scale(.93); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .home-journey-grid a.home-itinerary-card,
+  .home-page .home-journey-grid a.home-itinerary-card > img,
+  .home-page .home-journey-grid a.home-itinerary-card .home-itinerary-action { transition: none; transform: none !important; }
+}
+
+@keyframes home-action-hop {
+  0% { transform: translateY(0); }
+  45% { transform: translateY(-4px); }
+  75% { transform: translateY(0); }
+  100% { transform: translateY(-2px); }
+}
+/* Desktop actions lift once, gently, on hover. */
+@media (min-width: 761px) and (hover: hover) and (pointer: fine) {
+  .home-page .home-featured-routes-heading > a,
+  .home-page #destinations .home-inline-action {
+    display: inline-block;
+    transition: color 180ms ease, transform 200ms ease;
+  }
+  .home-page .home-featured-routes-heading > a:hover,
+  .home-page #destinations .home-inline-action:hover {
+    color: var(--home-brass-dark);
+    transform: translateY(-2px);
+    animation: home-action-hop 380ms ease-out both;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .home-featured-routes-heading > a:hover,
+  .home-page #destinations .home-inline-action:hover { transform: none; animation: none; }
+}
+
+/* Experience carousel: equal-height image and copy, with distinct type hierarchy. */
+@media (min-width: 761px) {
+  .home-page #destinations .home-route-layout {
+    padding-top: 36px;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+    gap: clamp(32px, 4vw, 58px);
+    align-items: stretch;
+  }
+  .home-page #destinations .home-city-gallery,
+  .home-page #destinations .home-route-copy {
+    height: clamp(460px, 36vw, 520px);
+  }
+  .home-page #destinations .home-city-gallery picture,
+  .home-page #destinations .home-city-gallery img {
+    width: 100%;
+    height: 100%;
+  }
+  .home-page #destinations .home-route-copy {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+  .home-page #destinations .home-city-kicker {
+    margin-bottom: 12px;
+  }
+  .home-page #destinations .home-route-copy > h2 {
+    margin: 0 0 40px;
+    font-size: clamp(38px, 3.6vw, 50px) !important;
+    line-height: 1.04;
+  }
+  .home-page #destinations .home-city-description {
+    min-height: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 2px;
+  }
+  .home-page #destinations .home-city-description h3 {
+    margin: 0 0 20px;
+    font-size: clamp(29px, 2.5vw, 36px);
+    line-height: 1.12;
+    letter-spacing: -.035em;
+  }
+  .home-page #destinations .home-city-description p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+  .home-page #destinations .home-city-description .home-inline-action {
+    margin-top: auto;
+    padding-top: 20px;
+    font-size: 14px;
+  }
+}

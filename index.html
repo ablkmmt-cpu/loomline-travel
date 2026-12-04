@@ -19,7 +19,7 @@
     <meta name="twitter:title" content="Loomline Travel | Independent China Travel Support" />
     <meta name="twitter:description" content="Loomline Travel helps first-time visitors travel China independently with practical planning and local support." />
     <link rel="canonical" href="https://loomlinetravel.com/" />
-    <meta name="theme-color" content="#10231f" />
+    <meta name="theme-color" content="#14283A" />
     <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/loomline-tab-fan14-16.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/loomline-tab-fan14-32.png" />
     <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/loomline-tab-fan14-64.png" />
@@ -27,7 +27,9 @@
     <noscript>
     </noscript>
     <link rel="stylesheet" href="assets/site-chrome.css?v=products-nav-11" />
-    <link rel="stylesheet" href="styles.css?v=hero-font-restore-1" />
+    <link rel="stylesheet" href="styles.css?v=homepage-porcelain-blue-1" />
+    <link rel="stylesheet" href="home-theme.css?v=porcelain-blue-65" />
+    <link rel="stylesheet" href="home-consultants.css?v=review1" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -102,8 +104,9 @@
       }
     </script>
   <!-- @@ANALYTICS@@ -->
+    <link rel="stylesheet" href="assets/unified-chrome.css?v=home-review1" />
   </head>
-  <body class="home-page">
+  <body class="home-page redesign-page">
     <main class="page" id="top">
       <section class="hero" aria-label="Loomline Travel homepage">
         <div class="hero-carousel" aria-hidden="true">
@@ -161,34 +164,24 @@
         <div class="hero-overlay"></div>
 
         <!-- @@HEADER@@ -->
-        <header class="site-header">
+<header class="site-header" id="redesign-header">
           <a class="brand" href="#top" aria-label="Loomline Travel home">
             <img class="brand-emblem" src="assets/brand/loomline-emblem-gold-smooth.png?v=4" alt="" decoding="async" />
             <img class="brand-wordmark" src="assets/brand/loomline-wordmark-ivory-smooth.png" alt="Loomline Travel" decoding="async" />
           </a>
 
           <nav class="nav-links" aria-label="Main navigation">
-            <details class="nav-products">
-              <summary>Products <span aria-hidden="true">⌄</span></summary>
-              <div class="nav-products-menu">
-                <a href="products/standard-routes/">
-                  <strong>Standard Routes</strong>
-                  <small>Browse ready-made itineraries</small>
-                </a>
-                <a href="products/tailor-made-trips/">
-                  <strong>Tailor-Made Trips</strong>
-                  <small>Plan a private journey</small>
-                </a>
-              </div>
-            </details>
-            <a href="#destinations">Destinations</a>
+            <a href="#itineraries">Itineraries</a>
             <a href="#experiences">Experiences</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#faq">FAQ</a>
+            <a href="#consultants">Consultants</a>
             <a href="#about">About Us</a>
           </nav>
 
           <div class="ttc-nav-actions">
             <a
-              class="ttc-nav-whatsapp"
+              class="ttc-nav-whatsapp home-whatsapp-button"
               href="https://api.whatsapp.com/send?phone=8618169157813&amp;text=Source%3A%20Header%20WhatsApp%20%7C%20Home"
               target="_blank"
               rel="noopener noreferrer"
@@ -197,8 +190,8 @@
               <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true">
                 <path d="M16.03 5.33a10.58 10.58 0 0 0-9.1 15.98L5.5 26.67l5.49-1.4a10.6 10.6 0 1 0 5.04-19.94Zm0 19.07c-1.7 0-3.37-.46-4.81-1.34l-.34-.2-3.26.83.87-3.18-.22-.35a8.47 8.47 0 1 1 7.76 4.24Zm4.65-6.35c-.25-.13-1.5-.74-1.74-.82-.23-.09-.4-.13-.57.13-.17.25-.66.82-.81.99-.15.17-.3.19-.55.06-.26-.12-1.08-.4-2.06-1.27a7.73 7.73 0 0 1-1.42-1.77c-.15-.26-.02-.4.11-.52.12-.11.26-.3.38-.44.13-.15.17-.26.26-.43.08-.17.04-.32-.02-.45-.07-.12-.58-1.38-.79-1.89-.2-.5-.42-.43-.57-.44h-.49c-.17 0-.45.06-.68.32-.23.25-.89.87-.89 2.12 0 1.25.92 2.46 1.04 2.63.13.17 1.8 2.75 4.37 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.08 1.51-.62 1.72-1.22.21-.59.21-1.1.15-1.21-.06-.1-.23-.17-.49-.3Z" />
               </svg>
+              <span>WhatsApp</span>
             </a>
-            <a class="nav-cta" href="contact.html">Plan My Trip</a>
           </div>
         </header>
 
@@ -208,369 +201,158 @@
             <span>More China.</span>
           </h1>
           <p class="subtitle">Every great trip is woven from small details.</p>
+        </div>
           <a class="hero-discover" href="#products" aria-label="Continue to Loomline Travel products">
             <span aria-hidden="true"></span>
           </a>
-        </div>
       </section>
 
-      <section class="services-section" id="products" aria-label="Loomline Travel products">
-        <div class="section-heading">
-          <h2>Choose How You Travel China</h2>
-          <p>Start with a proven route, or build a journey entirely around you.</p>
-        </div>
-
-        <div class="product-cards">
-          <article class="product-card product-standard">
-            <header class="product-head">
-              <img class="product-head-image" data-lazy-src="assets/home/service-classic-journeys.webp" alt="" loading="lazy" aria-hidden="true" decoding="async" />
-              <div class="product-head-copy">
-                <p class="product-kicker">Standard · Ready-Made</p>
-                <h3>Standard Routes</h3>
-                <p class="product-sub">Proven China itineraries, clearly planned day by day.</p>
-              </div>
-            </header>
-            <div class="product-body">
-              <div class="route">
-                <span class="route-pin">01</span>
-                <span class="route-info"><b>Start with a proven itinerary</b><span>Thoughtful day-by-day routes across China</span></span>
-              </div>
-              <div class="route">
-                <span class="route-pin">02</span>
-                <span class="route-info"><b>See the full plan upfront</b><span>Trip length, highlights, inclusions, and pace</span></span>
-              </div>
-              <div class="route">
-                <span class="route-pin">03</span>
-                <span class="route-info"><b>Follow it or make it yours</b><span>Travel as designed, or use it as your starting point</span></span>
-              </div>
-              <div class="cta-row">
-                <div class="cta-info">10+ routes · 6+ cities</div>
-                <a class="btn btn-solid" href="products/standard-routes/">Choose my route →</a>
-              </div>
-            </div>
+      <section class="home-promises" id="products" aria-label="What you can expect from Loomline Travel">
+        <div class="home-promises-grid">
+          <article class="home-promise">
+            <svg class="home-promise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" /><path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" /></svg>
+            <h3><span>Dedicated</span> <span>Trip Designer</span></h3>
+            <p>A real travel specialist to plan with you, from first idea to final details.</p>
           </article>
-
-          <article class="product-card product-custom">
-            <header class="product-head">
-              <img class="product-head-image" data-lazy-src="assets/home/service-tailor-made.webp" alt="" loading="lazy" aria-hidden="true" decoding="async" />
-              <div class="product-head-copy">
-                <p class="product-kicker">Custom · Built Around You</p>
-                <h3>Tailor-Made Trip</h3>
-                <p class="product-sub">A private China trip shaped around your dates, pace, and budget.</p>
-              </div>
-            </header>
-            <div class="product-body">
-              <div class="route">
-                <span class="route-pin">01</span>
-                <span class="route-info"><b>Tell us what you have in mind</b><span>Dates, days, cities, group size, interests</span></span>
-              </div>
-              <div class="route">
-                <span class="route-pin">02</span>
-                <span class="route-info"><b>Personal guidance within 24 hours</b><span>Thoughtful next steps from a real local expert</span></span>
-              </div>
-              <div class="route">
-                <span class="route-pin">03</span>
-                <span class="route-info"><b>One clear plan before you confirm</b><span>Transparent design fee · 40% deposit to book</span></span>
-              </div>
-              <div class="cta-row">
-                <div class="cta-info">Fully tailored · 24h first draft</div>
-                <a class="btn btn-solid" href="products/tailor-made-trips/">See how custom works →</a>
-              </div>
-            </div>
+          <article class="home-promise">
+            <svg class="home-promise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4" /><path d="M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5" /></svg>
+            <h3><span>Flexible</span> <span>Private Planning</span></h3>
+            <p>Travel at your pace, with preferred dates, interests, and travel style.</p>
+          </article>
+          <article class="home-promise">
+            <svg class="home-promise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /><path d="M9 12l.01 0" /><path d="M13 12l2 0" /><path d="M9 16l.01 0" /><path d="M13 16l2 0" /></svg>
+            <h3><span>Clear Plans</span> <span>&amp; Pricing</span></h3>
+            <p>A detailed itinerary and upfront cost, so you know exactly what to expect.</p>
+          </article>
+          <article class="home-promise">
+            <svg class="home-promise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-3a8 8 0 1 1 16 0v3" /><path d="M18 19c0 1.657 -2.686 3 -6 3" /><path d="M4 14a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-3" /><path d="M15 14a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-3" /></svg>
+            <h3><span>Support While</span> <span>You Travel</span></h3>
+            <p>Practical, responsive help during your trip for a smoother experience.</p>
           </article>
         </div>
       </section>
 
-      <section class="destinations-section" id="destinations" aria-label="Popular China trip ideas">
-        <div class="destinations-heading">
-          <h2>Popular China Trip Ideas</h2>
-          <p>Start with one city, or connect several places into a smoother China route.</p>
-        </div>
-
-        <div class="destination-scroll is-at-start" data-destination-scroll>
-          <button class="destination-arrow destination-arrow-left" type="button" data-scroll-dir="-1" aria-label="Scroll destinations left">Left</button>
-          <div class="destination-grid" aria-label="Destination cards" data-destination-track>
-            <a class="destination-card" data-destination="chengdu" href="destinations/chengdu/">
-              <img data-lazy-src="assets/home/city-chengdu.webp" alt="Chengdu and Sichuan travel scene" loading="lazy" decoding="async" />
-              <div class="destination-card-body">
-                <h3>Chengdu</h3>
-                <div class="destination-info">
-                  <p>Pandas, food, tea houses, and easy day trips.</p>
-                  <span>3-6 days</span>
-                  <em>Best for food, pandas, and relaxed city life</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/chongqing/">
-              <img data-lazy-src="assets/home/city-chongqing.webp" alt="Chongqing city night view" loading="lazy" decoding="async" data-lazy-srcset="assets/home/city-chongqing-640.webp 640w, assets/home/city-chongqing.webp 1672w" sizes="(max-width: 720px) 100vw, 960px" />
-              <div class="destination-card-body">
-                <h3>Chongqing</h3>
-                <div class="destination-info">
-                  <p>Hotpot, river views, steep streets, and cinematic nights.</p>
-                  <span>2-4 days</span>
-                  <em>Best for night views, food, and urban photography</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" data-destination="northeast" href="destinations/northeast-china/">
-              <img data-lazy-src="assets/destinations/northeast-china/hero.webp" alt="Illuminated ice architecture in Harbin, Northeast China" loading="lazy" decoding="async" />
-              <div class="destination-card-body">
-                <h3>Northeast China</h3>
-                <div class="destination-info">
-                  <p>Ice cities, volcanic landscapes, and northern heritage.</p>
-                  <span>7-10 days</span>
-                  <em>Best for winter, regional culture, and wide-open routes</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/beijing/">
-              <img data-lazy-src="assets/home/hero-great-wall.webp" alt="Great Wall near Beijing" loading="lazy" decoding="async" data-lazy-srcset="assets/home/hero-great-wall-640.webp 640w, assets/home/hero-great-wall.webp 1672w" sizes="(max-width: 720px) 100vw, 960px" />
-              <div class="destination-card-body">
-                <h3>Beijing</h3>
-                <div class="destination-info">
-                  <p>Imperial landmarks, hutongs, and the Great Wall.</p>
-                  <span>4-6 days</span>
-                  <em>Best for classic first-time China highlights</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/shanghai/">
-              <img data-lazy-src="assets/home/city-shanghai.webp" alt="Shanghai city skyline" loading="lazy" decoding="async" />
-              <div class="destination-card-body">
-                <h3>Shanghai</h3>
-                <div class="destination-info">
-                  <p>Historic lanes, skyline views, design, and day trips.</p>
-                  <span>3-5 days</span>
-                  <em>Best for design, comfort, and easy arrival</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/xian/">
-              <img data-lazy-src="assets/destinations/xian/01.webp" alt="Terracotta Army near Xi'an" loading="lazy" decoding="async" />
-              <div class="destination-card-body">
-                <h3>Xi'an</h3>
-                <div class="destination-info">
-                  <p>Ancient walls, night markets, and the Terracotta Army.</p>
-                  <span>2-4 days</span>
-                  <em>Best for ancient history and compact sightseeing</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/guilin/">
-              <img data-lazy-src="assets/home/city-guilin.webp" alt="Karst mountains and river near Guilin" loading="lazy" decoding="async" data-lazy-srcset="assets/home/city-guilin-640.webp 640w, assets/home/city-guilin.webp 1672w" sizes="(max-width: 720px) 100vw, 960px" />
-              <div class="destination-card-body">
-                <h3>Guilin</h3>
-                <div class="destination-info">
-                  <p>Karst rivers, Yangshuo, and rice terraces.</p>
-                  <span>3-5 days</span>
-                  <em>Best for landscapes, outdoor days, and slower travel</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/zhangjiajie/">
-              <img data-lazy-src="assets/destinations/zhangjiajie/01.webp" alt="Sandstone peaks in Zhangjiajie" loading="lazy" decoding="async" />
-              <div class="destination-card-body">
-                <h3>Zhangjiajie</h3>
-                <div class="destination-info">
-                  <p>Sandstone peaks, forest trails, and cableways.</p>
-                  <span>4-6 days</span>
-                  <em>Best for dramatic landscapes and active sightseeing</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/yunnan/">
-              <img data-lazy-src="assets/destinations/yunnan/01.webp" alt="Dali and Erhai Lake in Yunnan" loading="lazy" decoding="async" data-lazy-srcset="assets/destinations/yunnan/01-640.webp 640w, assets/destinations/yunnan/01.webp 1536w" sizes="(max-width: 720px) 100vw, 960px" />
-              <div class="destination-card-body">
-                <h3>Yunnan</h3>
-                <div class="destination-info">
-                  <p>Highland lakes, old towns, and diverse cultures.</p>
-                  <span>7-14 days</span>
-                  <em>Best for varied landscapes and a slower regional route</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/xinjiang/">
-              <img data-lazy-src="assets/destinations/xinjiang/01.webp" alt="Alpine landscape in Xinjiang" loading="lazy" decoding="async" />
-              <div class="destination-card-body">
-                <h3>Xinjiang</h3>
-                <div class="destination-info">
-                  <p>Alpine lakes, Silk Road cities, and vast drives.</p>
-                  <span>7-14 days</span>
-                  <em>Best for road trips, open landscapes, and food</em>
-                </div>
-              </div>
-            </a>
-
-            <a class="destination-card" href="destinations/tibet/">
-              <img data-lazy-src="assets/destinations/tibet/01.webp" alt="Potala Palace in Lhasa" loading="lazy" decoding="async" data-lazy-srcset="assets/destinations/tibet/01-640.webp 640w, assets/destinations/tibet/01.webp 1536w" sizes="(max-width: 720px) 100vw, 960px" />
-              <div class="destination-card-body">
-                <h3>Tibet</h3>
-                <div class="destination-info">
-                  <p>Sacred sites, highland lakes, and Himalayan journeys.</p>
-                  <span>5-10 days</span>
-                  <em>Best for culture, highland scenery, and guided routes</em>
-                </div>
-              </div>
-            </a>
+      <section class="home-featured-routes" id="itineraries" aria-labelledby="featured-routes-title">
+        <div class="home-featured-routes-inner">
+          <div class="home-featured-routes-heading">
+            <div>
+              <p class="home-overview-label">Standard routes</p>
+              <h2 id="featured-routes-title" data-no-fit>Featured journeys</h2>
+            </div>
+            <a href="products/standard-routes/">View all routes</a>
           </div>
-          <button class="destination-arrow destination-arrow-right" type="button" data-scroll-dir="1" aria-label="Scroll destinations right">Right</button>
-        </div>
 
-        <div class="destinations-cta">
-          <a href="#trip-plan-check">Start With Your Trip</a>
+          <div class="home-route-cards home-journey-grid">
+            <a class="home-itinerary-card home-itinerary-card-main is-std" href="products/standard-routes/snowy-mountains-3-day/" aria-label="View the 3-day Snowy Mountains itinerary">
+              <img src="assets/routes/snowy-mountains-3-day/hero-mount-siguniang.webp" alt="Snow peaks and alpine forest in Mount Siguniang's Shuangqiao Valley" width="1536" height="1024" loading="lazy" />
+              <span class="home-itinerary-shade" aria-hidden="true"></span>
+              <span class="home-itinerary-code">CD-STD-004</span>
+              <span class="home-itinerary-medal is-std" role="img" aria-label="Silver medal, standard route"><span aria-hidden="true"></span></span>
+              <span class="home-itinerary-copy">
+                <span class="home-itinerary-days">3 days</span>
+                <strong>Snowy Mountains</strong>
+                <span class="home-itinerary-destination">Sichuan</span>
+                <span class="home-itinerary-highlights">Mount Siguniang, Bipenggou, Dagu Glacier</span>
+                <span class="home-itinerary-action">View itinerary →</span>
+              </span>
+            </a>
+
+            <div class="home-itinerary-card-stack">
+              <a class="home-itinerary-card home-itinerary-card-small is-std" href="products/standard-routes/jiuzhaigou-grand-loop-5-day/" aria-label="View the 5-day Ring Loop Jiuzhaigou itinerary">
+                <img src="assets/routes/jiuzhaigou-grand-loop-5-day/dagu-glacier.webp" alt="Snow-covered mountain ranges viewed from Dagu Glacier" width="1536" height="2048" loading="lazy" />
+                <span class="home-itinerary-shade" aria-hidden="true"></span>
+                <span class="home-itinerary-code">CD-STD-002</span>
+                <span class="home-itinerary-medal is-std" role="img" aria-label="Silver medal, standard route"><span aria-hidden="true"></span></span>
+                <span class="home-itinerary-copy">
+                  <span class="home-itinerary-days">5 days</span>
+                  <strong>Ring Loop Jiuzhaigou</strong>
+                  <span class="home-itinerary-destination">Sichuan</span>
+                  <span class="home-itinerary-highlights home-grid-highlights">Bipenggou, Dagu Glacier, Jiuzhaigou, Huanglong, Mount Siguniang</span>
+                  <span class="home-itinerary-action">View itinerary →</span>
+                </span>
+              </a>
+
+              <a class="home-itinerary-card home-itinerary-card-small is-std" href="products/standard-routes/northeast-winter-7-day/" aria-label="View the 7-day Northeast Winter Wonderland itinerary">
+                <img src="assets/routes/northeast-winter-7-day/snow-town.webp" alt="Snow-covered wooden houses and red lanterns in China Snow Town" width="1500" height="1125" loading="lazy" />
+                <span class="home-itinerary-shade" aria-hidden="true"></span>
+                <span class="home-itinerary-code">DB-STD-001</span>
+                <span class="home-itinerary-medal is-std" role="img" aria-label="Silver medal, standard route"><span aria-hidden="true"></span></span>
+                <span class="home-itinerary-copy">
+                  <span class="home-itinerary-days">7 days</span>
+                  <strong>Northeast Winter Wonderland</strong>
+                  <span class="home-itinerary-destination">Heilongjiang &amp; Jilin</span>
+                  <span class="home-itinerary-highlights home-grid-highlights">Harbin, China Snow Town, Changbai Mountain, Yanji, Jilin</span>
+                  <span class="home-itinerary-action">View itinerary →</span>
+                </span>
+              </a>
+
+              <a class="home-itinerary-card home-itinerary-card-small is-std" href="products/standard-routes/snow-mountain-jiuzhaigou-4-day/" aria-label="View the 4-day Snow Mountain Jiuzhaigou itinerary">
+                <img src="assets/routes/snow-mountain-jiuzhaigou-4-day/day-2-winter-jiuzhaigou.webp" alt="An ice-blue lake, snowy forest and mountain peaks in winter Jiuzhaigou" width="1500" height="1000" loading="lazy" />
+                <span class="home-itinerary-shade" aria-hidden="true"></span>
+                <span class="home-itinerary-code">CD-STD-003</span>
+                <span class="home-itinerary-medal is-std" role="img" aria-label="Silver medal, standard route"><span aria-hidden="true"></span></span>
+                <span class="home-itinerary-copy">
+                  <span class="home-itinerary-days">4 days</span>
+                  <strong>Snow Mountain Jiuzhaigou</strong>
+                  <span class="home-itinerary-destination">Sichuan</span>
+                  <span class="home-itinerary-highlights home-grid-highlights">Mount Siguniang, Jiuzhaigou, Huanglong, Dujiangyan</span>
+                  <span class="home-itinerary-action">View itinerary →</span>
+                </span>
+              </a>
+              <article class="home-itinerary-card home-itinerary-card-small is-std is-coming-soon" aria-label="Beijing Classic, coming soon">
+                <img src="assets/destinations/beijing/hero.webp" alt="Historic Beijing" loading="lazy" />
+                <span class="home-itinerary-code">BJ-STD-001</span>
+                <span class="home-itinerary-medal is-std" role="img" aria-label="Silver medal, standard route"><span aria-hidden="true"></span></span>
+                <span class="home-itinerary-copy"><span class="home-itinerary-days">4 days</span><strong>Beijing Classic</strong><span class="home-itinerary-destination">Beijing</span><span class="home-itinerary-highlights home-grid-highlights">Great Wall, Forbidden City, Hutongs</span><span class="home-itinerary-status">Coming soon</span></span>
+              </article>
+              <article class="home-itinerary-card home-itinerary-card-small is-std is-coming-soon" aria-label="Shanghai and Water Towns, coming soon">
+                <img src="assets/destinations/shanghai/hero.webp" alt="Shanghai skyline" loading="lazy" />
+                <span class="home-itinerary-code">SH-STD-001</span>
+                <span class="home-itinerary-medal is-std" role="img" aria-label="Silver medal, standard route"><span aria-hidden="true"></span></span>
+                <span class="home-itinerary-copy"><span class="home-itinerary-days">4 days</span><strong>Shanghai &amp; Water Towns</strong><span class="home-itinerary-destination">Shanghai</span><span class="home-itinerary-highlights home-grid-highlights">The Bund, Yu Garden, Zhujiajiao</span><span class="home-itinerary-status">Coming soon</span></span>
+              </article>
+              <article class="home-itinerary-card home-itinerary-card-small is-std is-coming-soon" aria-label="Guilin and Yangshuo, coming soon">
+                <img src="assets/destinations/guilin/hero.webp" alt="Karst scenery in Guilin" loading="lazy" />
+                <span class="home-itinerary-code">GL-STD-001</span>
+                <span class="home-itinerary-medal is-std" role="img" aria-label="Silver medal, standard route"><span aria-hidden="true"></span></span>
+                <span class="home-itinerary-copy"><span class="home-itinerary-days">4 days</span><strong>Guilin &amp; Yangshuo</strong><span class="home-itinerary-destination">Guilin &amp; Yangshuo</span><span class="home-itinerary-highlights home-grid-highlights">Li River, Karst peaks, Yangshuo countryside</span><span class="home-itinerary-status">Coming soon</span></span>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="experiences-section" id="experiences" aria-label="Immersive China experiences">
-        <div class="experiences-heading">
-          <p>Immersive Experiences</p>
-          <h2>Make China More Than a Checklist</h2>
-          <span>Add hands-on cultural experiences to your route, from tea and crafts to wellness, food, shows, and local traditions.</span>
-        </div>
-
-        <div class="experience-filters" aria-label="Experience categories">
-          <button class="is-active" type="button" data-experience-filter="all">All</button>
-          <button type="button" data-experience-filter="wellness">Wellness</button>
-          <button type="button" data-experience-filter="crafts">Crafts</button>
-          <button type="button" data-experience-filter="food-tea">Food &amp; Tea</button>
-          <button type="button" data-experience-filter="culture">Culture</button>
-          <button type="button" data-experience-filter="shows">Shows</button>
-        </div>
-
-        <div class="experience-bento is-collapsed" id="experience-list" data-experience-list>
-          <a class="experience-card experience-card-large" href="experiences/tea-culture/" data-experience-categories="food-tea culture" aria-label="Explore the Tea Culture experience">
-            <img data-lazy-src="assets/experiences/tea-culture/hero.webp" alt="Tea and food culture in China" loading="lazy" decoding="async" />
-            <div class="experience-copy">
+      <section class="destinations-section home-route-section" id="destinations" aria-label="Experiences in China">
+        <div class="home-route-layout">
+          <div class="home-city-gallery" id="experiences" role="region" aria-label="Experience photographs" aria-roledescription="carousel" tabindex="0">
+          <picture>
+            <img
+              src="assets/experiences/tea-culture/hero.webp"
+              alt="Tea culture experience in Chengdu"
+              width="1672"
+              height="941"
+              loading="lazy"
+            />
+          </picture>
+            <div class="home-city-controls">
+              <button type="button" class="home-city-prev" aria-label="Previous experience">←</button>
+              <span class="home-city-position" aria-live="polite">Tea Culture</span>
+              <button type="button" class="home-city-next" aria-label="Next experience">→</button>
+            </div>
+          </div>
+          <div class="home-route-copy">
+            <p class="home-overview-label home-city-kicker">Experiences</p>
+            <h2 data-no-fit>Things to do</h2>
+            <div class="home-city-description">
               <h3>Tea Culture</h3>
-              <p>Gaiwan tea, teahouses, local snacks</p>
+              <p>Take a seat at a Chengdu tea table and learn to brew with a gaiwan. Explore how water, timing, and repeated infusions change the flavor, with a host explaining teahouse customs along the way. Try the techniques yourself, discover which teas suit your taste, and learn what to look for when choosing tea to bring home.</p>
+              <a class="home-inline-action" href="experiences/tea-culture/">Explore Tea Culture →</a>
             </div>
-            <div class="experience-details">
-              <p>Slow down with Chinese tea tasting, teahouse culture, and local food moments built into your route.</p>
-              <span>Best for first-time visitors and food lovers</span>
-              <em>Typical time: 70-90 minutes</em>
-            </div>
-          </a>
-
-          <a class="experience-card experience-card-tall" href="experiences/traditional-wellness/" data-experience-categories="wellness culture" aria-label="Explore the Traditional Wellness experience">
-            <img data-lazy-src="assets/experiences/traditional-wellness/hero.webp" alt="Traditional wellness experience in China" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Wellness</h3>
-              <p>Local wellness session</p>
-            </div>
-            <div class="experience-details">
-              <p>Try a local wellness experience such as TCM-style tuina, cupping introduction, or foot massage.</p>
-              <span>Best for slow travel and recovery days</span>
-              <em>Typical time: 1-2 hours</em>
-            </div>
-          </a>
-
-          <a class="experience-card" href="experiences/panda-volunteer/" data-experience-categories="culture" data-experience-tone="muted" aria-label="Explore the Panda Volunteer experience">
-            <img data-lazy-src="assets/experiences/panda-volunteer/hero.webp" alt="Traveler preparing bamboo with a panda keeper at a Sichuan conservation base" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Panda Volunteer</h3>
-              <p>Conservation, bamboo, keeper insight</p>
-            </div>
-            <div class="experience-details">
-              <p>Support approved daily care tasks and learn how giant panda welfare guides every part of the experience.</p>
-              <span>Best for wildlife lovers and responsible travelers</span>
-              <em>Typical time: 4-6 hours</em>
-            </div>
-          </a>
-
-          <a class="experience-card experience-card-wide" href="experiences/sichuan-cuisine-museum/" data-experience-categories="food-tea culture" data-experience-tone="muted" aria-label="Explore the Sichuan Cuisine Museum cooking experience">
-            <img data-lazy-src="assets/experiences/sichuan-cuisine-museum/hero.webp" alt="Traveler learning wok cooking from a Sichuan chef" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Sichuan Cooking</h3>
-              <p>Museum, ingredients, hands-on wok</p>
-            </div>
-            <div class="experience-details">
-              <p>Visit the Sichuan Cuisine Museum, understand the region's signature flavors, and cook at the wok with a local chef.</p>
-              <span>Best for food lovers and hands-on travelers</span>
-              <em>Typical time: 3-4 hours</em>
-            </div>
-          </a>
-
-          <a class="experience-card" href="experiences/yunnan-tie-dye/" data-experience-categories="crafts culture" aria-label="Explore the Yunnan Tie-Dye experience">
-            <img data-lazy-src="assets/experiences/yunnan-tie-dye/hero.webp" alt="Yunnan tie dye workshop" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Tie-Dye</h3>
-              <p>Color, cloth, hands-on craft</p>
-            </div>
-            <div class="experience-details">
-              <p>Create a small textile piece and learn the visual language behind traditional tie-dye craft.</p>
-              <span>Best for families and craft lovers</span>
-              <em>Typical time: 1.5-2 hours</em>
-            </div>
-          </a>
-
-          <a class="experience-card" href="experiences/pottery-workshop/" data-experience-categories="crafts culture" aria-label="Explore the Chinese Pottery experience">
-            <img data-lazy-src="assets/experiences/pottery-workshop/hero.webp" alt="Chinese pottery workshop" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Pottery</h3>
-              <p>Clay, wheel, lasting memory</p>
-            </div>
-            <div class="experience-details">
-              <p>Shape clay on a pottery wheel and create a one-of-a-kind piece with a local craft teacher.</p>
-              <span>Best for families and hands-on makers</span>
-              <em>Typical time: 1.5-2 hours</em>
-            </div>
-          </a>
-
-          <a class="experience-card" href="experiences/seal-carving/" data-experience-categories="crafts culture" aria-label="Explore the Seal Carving experience">
-            <img data-lazy-src="assets/experiences/seal-carving/hero.webp" alt="Seal carving and engraving craft" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Seal Craft</h3>
-              <p>Traditional handcraft</p>
-            </div>
-            <div class="experience-details">
-              <p>Explore a classic Chinese handcraft through seal carving, engraving, or a guided artisan session.</p>
-              <span>Best for design and culture lovers</span>
-              <em>Typical time: 1.5-3 hours</em>
-            </div>
-          </a>
-
-          <a class="experience-card experience-card-wide" href="experiences/imperial-dinner-show/" data-experience-categories="shows food-tea culture" aria-label="Explore the Imperial Dinner Show experience">
-            <img data-lazy-src="assets/experiences/imperial-dinner-show/hero.webp" alt="Dinner shows and local performances" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Dinner Show</h3>
-              <p>Meal, theatre, evening atmosphere</p>
-            </div>
-            <div class="experience-details">
-              <p>Step into a palace-inspired evening of historical costume, ceremonial dishes, music, and dance.</p>
-              <span>Best for couples, families, and evening plans</span>
-              <em>Typical time: 1.5-2 hours</em>
-            </div>
-          </a>
-
-          <a class="experience-card experience-card-small" href="experiences/sichuan-mahjong/" data-experience-categories="culture food-tea" aria-label="Explore the Sichuan Mahjong experience">
-            <img data-lazy-src="assets/experiences/sichuan-mahjong/hero.webp" alt="Sichuan mahjong class" loading="lazy" decoding="async" />
-            <div class="experience-copy">
-              <h3>Mahjong</h3>
-              <p>Local table culture</p>
-            </div>
-            <div class="experience-details">
-              <p>Learn the basics of Sichuan Mahjong and why it matters in everyday Chengdu life.</p>
-              <span>Best for curious social travelers</span>
-              <em>Typical time: 2-2.5 hours</em>
-            </div>
-          </a>
+          </div>
         </div>
-
-        <button class="experiences-toggle" type="button" data-experience-toggle aria-expanded="false" aria-controls="experience-list">
-          <span data-experience-toggle-label>View all 9 experiences</span>
-          <span class="experiences-toggle-icon" aria-hidden="true"></span>
-        </button>
-
       </section>
+
+
 
       <section class="traveler-reviews" id="reviews" aria-labelledby="traveler-reviews-title">
         <div class="traveler-reviews-inner">
@@ -671,6 +453,227 @@
             </details>
           </div>
         </div>
+      </section>
+
+      <section class="home-consultants" id="consultants" aria-labelledby="consultants-title">
+        <div class="home-consultants-heading">
+          <p class="home-consultants-kicker">Our people</p>
+          <h2 id="consultants-title" data-no-fit>The people behind your journey.</h2>
+          <p>Talk to someone who knows China, and takes the time to know you.</p>
+        </div>
+        <p class="home-consultants-swipe">Swipe to meet the team →</p>
+        <div class="home-consultants-grid" tabindex="0" aria-label="Travel consultants, swipe or use arrow keys to browse">
+          <article class="home-consultant">
+            <div class="home-consultant-photo home-consultant-placeholder photo-april" role="img" aria-label="Sample portrait for April, placeholder profile"></div>
+            <div class="home-consultant-identity"><div class="home-consultant-name"><h3>April</h3></div><p>Travel Designer</p></div>
+            <ul class="home-consultant-facts">
+              <li><svg aria-hidden="true" data-icon="message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg><span>English · 中文</span></li>
+              <li><svg aria-hidden="true" data-icon="map-pin"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+  <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+</svg><span>Sichuan · Chongqing</span></li>
+            </ul>
+            <p class="home-consultant-intro">Thoughtfully paced journeys, with local food and room to explore.</p>
+            <div class="home-consultant-actions">
+              <button type="button" class="consultant-contact" data-contact-preview="April"><svg aria-hidden="true" data-icon="brand-whatsapp"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+  <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+</svg><span>WhatsApp</span></button>
+              <button type="button" class="consultant-contact consultant-contact-outline" data-contact-preview="April"><svg aria-hidden="true" data-icon="brand-wechat"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16.5 10c3.038 0 5.5 2.015 5.5 4.5c0 1.397 -.778 2.645 -2 3.47l0 2.03l-1.964 -1.178a6.649 6.649 0 0 1 -1.536 .178c-3.038 0 -5.5 -2.015 -5.5 -4.5s2.462 -4.5 5.5 -4.5" />
+  <path d="M11.197 15.698c-.69 .196 -1.43 .302 -2.197 .302a8.008 8.008 0 0 1 -2.612 -.432l-2.388 1.432v-2.801c-1.237 -1.082 -2 -2.564 -2 -4.199c0 -3.314 3.134 -6 7 -6c3.782 0 6.863 2.57 7 5.785l0 .233" />
+  <path d="M10 8h.01" />
+  <path d="M7 8h.01" />
+  <path d="M15 14h.01" />
+  <path d="M18 14h.01" />
+</svg><span>WeChat</span></button>
+            </div>
+          </article>
+          <article class="home-consultant">
+            <div class="home-consultant-photo home-consultant-placeholder photo-stephen" role="img" aria-label="Generated placeholder portrait for Stephen"></div>
+            <div class="home-consultant-identity"><div class="home-consultant-name"><h3>Stephen</h3></div><p>Founder · Travel Designer</p></div>
+            <ul class="home-consultant-facts">
+              <li><svg aria-hidden="true" data-icon="message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg><span>English · 中文</span></li>
+              <li><svg aria-hidden="true" data-icon="map-pin"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+  <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+</svg><span>China, planned around you</span></li>
+            </ul>
+            <p class="home-consultant-intro">I help turn your ideas into a China journey that feels right for you.</p>
+            <div class="home-consultant-actions">
+              <a class="consultant-contact" data-consultant-contact href="https://api.whatsapp.com/send?phone=8618169157813" target="_blank" rel="noopener noreferrer" aria-label="Contact Stephen on WhatsApp"><svg aria-hidden="true" data-icon="brand-whatsapp"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+  <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+</svg><span>WhatsApp</span></a>
+              <button type="button" class="consultant-contact consultant-contact-outline" data-contact-preview="Stephen"><svg aria-hidden="true" data-icon="brand-wechat"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16.5 10c3.038 0 5.5 2.015 5.5 4.5c0 1.397 -.778 2.645 -2 3.47l0 2.03l-1.964 -1.178a6.649 6.649 0 0 1 -1.536 .178c-3.038 0 -5.5 -2.015 -5.5 -4.5s2.462 -4.5 5.5 -4.5" />
+  <path d="M11.197 15.698c-.69 .196 -1.43 .302 -2.197 .302a8.008 8.008 0 0 1 -2.612 -.432l-2.388 1.432v-2.801c-1.237 -1.082 -2 -2.564 -2 -4.199c0 -3.314 3.134 -6 7 -6c3.782 0 6.863 2.57 7 5.785l0 .233" />
+  <path d="M10 8h.01" />
+  <path d="M7 8h.01" />
+  <path d="M15 14h.01" />
+  <path d="M18 14h.01" />
+</svg><span>WeChat</span></button>
+            </div>
+          </article>
+          <article class="home-consultant">
+            <div class="home-consultant-photo home-consultant-placeholder photo-emma" role="img" aria-label="Sample portrait for Emma, placeholder profile"></div>
+            <div class="home-consultant-identity"><div class="home-consultant-name"><h3>Emma</h3></div><p>Travel Designer</p></div>
+            <ul class="home-consultant-facts">
+              <li><svg aria-hidden="true" data-icon="message-circle"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</svg><span>English · 中文</span></li>
+              <li><svg aria-hidden="true" data-icon="map-pin"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+  <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+</svg><span>Beijing · Shanghai</span></li>
+            </ul>
+            <p class="home-consultant-intro">A local perspective on the landmarks and everyday life of China.</p>
+            <div class="home-consultant-actions">
+              <button type="button" class="consultant-contact" data-contact-preview="Emma"><svg aria-hidden="true" data-icon="brand-whatsapp"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+  <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+</svg><span>WhatsApp</span></button>
+              <button type="button" class="consultant-contact consultant-contact-outline" data-contact-preview="Emma"><svg aria-hidden="true" data-icon="brand-wechat"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16.5 10c3.038 0 5.5 2.015 5.5 4.5c0 1.397 -.778 2.645 -2 3.47l0 2.03l-1.964 -1.178a6.649 6.649 0 0 1 -1.536 .178c-3.038 0 -5.5 -2.015 -5.5 -4.5s2.462 -4.5 5.5 -4.5" />
+  <path d="M11.197 15.698c-.69 .196 -1.43 .302 -2.197 .302a8.008 8.008 0 0 1 -2.612 -.432l-2.388 1.432v-2.801c-1.237 -1.082 -2 -2.564 -2 -4.199c0 -3.314 3.134 -6 7 -6c3.782 0 6.863 2.57 7 5.785l0 .233" />
+  <path d="M10 8h.01" />
+  <path d="M7 8h.01" />
+  <path d="M15 14h.01" />
+  <path d="M18 14h.01" />
+</svg><span>WeChat</span></button>
+            </div>
+          </article>
+        </div>
+        <p class="home-consultants-preview">Design preview · Placeholder portraits and profiles</p>
+        <dialog class="consultant-contact-dialog" aria-labelledby="consultant-contact-title">
+          <h3 id="consultant-contact-title">Contact details coming soon</h3>
+          <p>This profile is being prepared. Please use our trip planning form to get in touch with the team.</p>
+          <form method="dialog"><button class="consultant-contact" type="submit">Close</button></form>
+        </dialog>
       </section>
 
       <!-- LEAD-MAGNET-SLOT: 免费《首次来华 7 天路线 PDF》邮箱捕获条就绪后，在页脚之前插入 -->
@@ -915,7 +918,7 @@
     </main>
 
     <!-- @@FOOTER@@ -->
-    <footer class="site-footer" aria-label="Loomline Travel footer">
+<footer class="site-footer" id="redesign-footer" aria-label="Loomline Travel footer">
       <div class="footer-main">
         <div class="footer-identity">
           <a class="footer-brand" href="#top" aria-label="Loomline Travel home">
@@ -926,29 +929,21 @@
           <!-- 公司地址（待补充）：如 Rm 502, No.12 Xinhua Avenue, Chengdu, Sichuan, China -->
           <p class="footer-contact-label">Contact us</p>
           <div class="footer-contact-links">
-            <a
-              class="footer-feedback-link footer-whatsapp"
-              href="https://api.whatsapp.com/send?phone=8618169157813"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Chat with Loomline Travel on WhatsApp"
-            >
-              <span>Chat on WhatsApp</span>
+            <a class="footer-feedback-link" href="mailto:hello@loomlinetravel.com" aria-label="Send feedback and suggestions to Loomline Travel">
+              <span>Feedback &amp; Suggestions</span>
             </a>
-            <a class="footer-feedback-link" href="mailto:hello@loomlinetravel.com" aria-label="Email Loomline Travel at hello@loomlinetravel.com">
-              <span>Email us</span>
-            </a>
+            <a class="footer-feedback-link" href="partner.html">Partnerships</a>
           </div>
         </div>
 
         <nav class="footer-navigation" aria-label="Footer navigation">
           <p>Explore</p>
-          <a href="#products">Products</a>
-          <a href="#destinations">Destinations</a>
+          <a href="#itineraries">Itineraries</a>
           <a href="#experiences">Experiences</a>
-          <a href="#about">About Us</a>
+          <a href="#reviews">Reviews</a>
           <a href="#faq">FAQ</a>
-          <a href="partner.html">Partnerships</a>
+          <a href="#consultants">Consultants</a>
+          <a href="#about">About Us</a>
         </nav>
 
         <div class="footer-follow">
@@ -977,9 +972,15 @@
     
 
     <script src="title-fit.js?v=5"></script>
-    <script src="script.js?v=performance-3"></script>
+    <script src="home-destinations.js?v=8"></script>
+    <script src="home-consultants.js?v=1"></script>
+    <link rel="stylesheet" href="home-motion.css?v=1" />
+    <script src="home-motion.js?v=1"></script>
+    <link rel="stylesheet" href="home-details.css?v=1" />
+    <script src="home-details.js?v=1"></script>
+    <script src="home-inquiry.js?v=review1"></script>
     <script src="form-date.js?v=2"></script>
-    <script src="whatsapp-float.js?v=wa-header-source-1"></script>
+    <script src="home-whatsapp.js?v=review1"></script>
     <script src="assets/analytics.js?v=mobile-cards-1"></script>
 </body>
 </html>

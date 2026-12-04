@@ -1,0 +1,95 @@
+@import url("./local-fonts.css?v=1");
+
+/* One isolated, opaque header/footer for every production page.
+   All colors are literal here, never inherited from a page theme. */
+#redesign-header, #redesign-header :where(*:not(svg):not(path)), #redesign-footer, #redesign-footer * {
+  all: revert; box-sizing: border-box; font: inherit; color: inherit;
+  letter-spacing: normal; text-transform: none; text-align: left;
+}
+#redesign-header, #redesign-footer { direction: ltr; -webkit-font-smoothing: antialiased; }
+#redesign-header a, #redesign-footer a { text-decoration: none; cursor: pointer; }
+#redesign-header img, #redesign-footer img { display: block; max-width: 100%; object-fit: contain; }
+#redesign-header :focus-visible, #redesign-footer :focus-visible { outline: 2px solid #d1b07d; outline-offset: 4px; }
+#redesign-header.site-header {
+  position: fixed !important; inset: 0 0 auto !important; z-index: 250 !important;
+  display: grid !important; grid-template-columns: minmax(240px,288px) minmax(0,1fr) auto;
+  align-items: center; gap: 28px; width: 100%; min-height: 84px; margin: 0;
+  padding: 20px clamp(22px,5vw,68px); border: 0; border-bottom: 1px solid #3b4142;
+  background: #14283a !important; background-image: none !important; opacity: 1 !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  box-shadow: 0 10px 28px rgba(14,30,43,.12); color: #f7f5ef;
+  font: 700 14px/1.2 "Inter",sans-serif; transform: none !important;
+}
+#redesign-header::before, #redesign-header::after, #redesign-footer::before, #redesign-footer::after { content: none !important; }
+#redesign-header .brand { display: flex; align-items: center; gap: 12px; min-width: 0; width: auto; height: auto; }
+#redesign-header .brand-emblem { width: 66px; height: auto; flex: 0 0 66px; }
+#redesign-header .brand-wordmark { width: 210px; height: auto; min-width: 0; flex: 0 1 210px; }
+#redesign-header .nav-links { display: flex; justify-content: center; align-items: center; gap: clamp(14px,1.8vw,26px); min-width: 0; width: auto; margin: 0; padding: 0; }
+#redesign-header .nav-links > a { display: inline-block; flex: 0 0 auto; white-space: nowrap; color: #dedfdd; font-size: 14px; font-weight: 700; line-height: 1.2; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+#redesign-header .nav-links > a:hover, #redesign-header .nav-links > a[aria-current="location"] { color: #d1b07d; text-decoration-line: underline; }
+#redesign-header .ttc-nav-actions { display: flex; align-items: center; justify-content: flex-end; justify-self: end; min-width: 0; gap: 9px; }
+#redesign-header .home-whatsapp-button { display: inline-flex; position: relative; isolation: isolate; align-items: center; justify-content: center; flex: 0 0 auto; gap: 9px; width: auto; min-width: 130px; height: 42px; padding: 0 21px 0 15px; border: 1px solid #828c94; border-radius: 9px; background: #14283a; color: #f7f5ef; font: 700 14px/1.2 "Inter",sans-serif; box-shadow: none; transform: none; cursor: pointer; }
+#redesign-header .home-whatsapp-button svg { display: block; width: 25px; height: 25px; flex: 0 0 25px; fill: currentColor; }
+#redesign-header .home-whatsapp-button svg path { fill: currentColor; }
+#redesign-header .home-whatsapp-button::after { content: none !important; }
+#redesign-header .home-whatsapp-button:hover, #redesign-header .home-whatsapp-button:focus-visible { background: #f7f5ef; color: #14283a; border-color: #f7f5ef; }
+#redesign-footer.site-footer { position: relative; display: block; width: 100%; min-width: 0; margin: 0; padding: clamp(72px,7vw,104px) clamp(24px,6vw,92px) 28px; border: 0; border-top: 1px solid #434544; background: #14283a !important; background-image: none !important; color: #b7bcbf; opacity: 1 !important; font: 600 16px/1.6 "Inter",sans-serif; align-self: stretch; }
+#redesign-footer .footer-main, #redesign-footer .footer-bottom { width: min(1180px,100%); margin: 0 auto; }
+#redesign-footer .footer-main { display: grid; grid-template-columns: minmax(300px,1.5fr) minmax(112px,.5fr) minmax(112px,.5fr) minmax(175px,.65fr); gap: clamp(24px,3vw,48px); align-items: start; padding-bottom: clamp(58px,6vw,84px); }
+#redesign-footer .footer-identity { display: block; max-width: 460px; }
+#redesign-footer .footer-brand { display: flex; align-items: center; gap: 14px; width: fit-content; max-width: 100%; }
+#redesign-footer .footer-brand img:first-child { width: 64px; height: auto; flex: 0 0 64px; }
+#redesign-footer .footer-brand img:last-child { width: 210px; height: auto; min-width: 0; flex: 0 1 210px; }
+#redesign-footer .footer-tagline { display: block; max-width: 410px; margin: 26px 0 0; font-size: clamp(17px,1.6vw,22px); font-weight: 600; line-height: 1.55; }
+#redesign-footer .footer-contact-label { display: block; margin: 26px 0 8px; }
+#redesign-footer .footer-contact-label, #redesign-footer .footer-navigation > p, #redesign-footer .footer-follow > p, #redesign-footer .footer-policies > p { font: 800 12px/1.6 "Inter",sans-serif; letter-spacing: .06em; color: #d1b07d; }
+#redesign-footer .footer-navigation, #redesign-footer .footer-follow, #redesign-footer .footer-policies, #redesign-footer .footer-contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+#redesign-footer .footer-contact-links { margin-top: 12px; }
+#redesign-footer .footer-navigation > p, #redesign-footer .footer-follow > p, #redesign-footer .footer-policies > p { margin: 0 0 8px; }
+#redesign-footer .footer-navigation a, #redesign-footer .footer-feedback-link { display: inline-block; color: #b7bcbf; font: 600 16px/1.6 "Inter",sans-serif; }
+#redesign-footer a:hover { color: #f7f5ef; }
+#redesign-footer .footer-bottom { display: flex; min-height: 62px; align-items: center; justify-content: space-between; gap: 24px; padding-top: 24px; border-top: 1px solid #3e4243; }
+#redesign-footer .footer-bottom p { display: block; margin: 0; color: #818e97; font: 400 14px/1.5 "Inter",sans-serif; }
+#redesign-footer .footer-bottom a { display: inline-flex; align-items: center; gap: 9px; color: #b7bcbf; font: 700 14px/1.5 "Inter",sans-serif; }
+#redesign-footer .footer-bottom span { color: #d1b07d; font-size: 16px; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  #redesign-header.site-header { grid-template-columns: minmax(0,1fr) auto; grid-template-rows: auto auto; gap: 14px 24px; padding: 16px 28px; }
+  #redesign-header .brand { grid-column: 1; grid-row: 1; }
+  #redesign-header .nav-links { grid-column: 1 / -1; grid-row: 2; }
+  #redesign-header .ttc-nav-actions { grid-column: 2; grid-row: 1; }
+}
+@media (max-width: 920px) {
+  #redesign-footer.site-footer { padding: 64px 22px 22px; }
+  #redesign-footer .footer-main { grid-template-columns: 1fr 1fr; gap: 44px 30px; padding-bottom: 50px; }
+  #redesign-footer .footer-identity { grid-column: 1 / -1; }
+  #redesign-footer .footer-tagline { max-width: 330px; margin-top: 22px; font-size: 16px; }
+}
+@media (max-width: 760px) {
+  #redesign-header.site-header { min-height: 102px; grid-template-columns: minmax(0,1fr) auto; grid-template-rows: 40px auto; gap: 10px 14px; padding: 14px 14px 12px; }
+  #redesign-header .brand { grid-column: 1; grid-row: 1; gap: 9px; height: 40px; }
+  #redesign-header .brand-emblem { width: 42px; flex-basis: 42px; }
+  #redesign-header .brand-wordmark { width: 120px; flex-basis: 120px; }
+  #redesign-header .nav-links { grid-column: 1 / -1; grid-row: 2; width: 100%; justify-content: space-between; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+  #redesign-header .nav-links > a { font-size: 10.5px; }
+  #redesign-header .ttc-nav-actions { grid-column: 2; grid-row: 1; }
+  #redesign-header .home-whatsapp-button { min-width: 112px; height: 36px; padding: 0 11px; gap: 6px; border-radius: 8px; font-size: 12px; }
+  #redesign-header .home-whatsapp-button svg { width: 20px; height: 20px; flex-basis: 20px; }
+  /* Keep a 44px touch target around the smaller visible button. */
+  #redesign-header .home-whatsapp-button::after { content: "" !important; position: absolute; inset: -4px 0; border-radius: inherit; }
+  #redesign-footer .footer-brand img:first-child { width: 48px; flex-basis: 48px; }
+  #redesign-footer .footer-brand img:last-child { width: 182px; flex-basis: 182px; }
+}
+@media (max-width: 560px) {
+  #redesign-footer .footer-main { grid-template-columns: 1fr; gap: 38px; }
+  #redesign-footer .footer-identity { grid-column: auto; }
+  #redesign-footer .footer-bottom { flex-direction: column; align-items: flex-start; gap: 14px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #redesign-header .home-whatsapp-button::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border: 1px solid #ffe294; border-radius: inherit; box-shadow: 0 0 8px rgba(239,199,109,.3); animation: chrome-whatsapp-glow 2.4s linear infinite; }
+  @keyframes chrome-whatsapp-glow { from { opacity: .78; transform: scale(1); } to { opacity: 0; transform: scale(1.12,1.38); } }
+  #redesign-header a, #redesign-footer a { transition: color 180ms ease, background-color 180ms ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #redesign-header *, #redesign-footer * { animation: none !important; transition: none !important; }
+  #redesign-header .home-whatsapp-button::before { content: none !important; }
+}
