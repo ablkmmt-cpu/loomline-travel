@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Illustrated profile placeholder">
+ <defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e8ddd0"/><stop offset="1" stop-color="#cedce0"/></linearGradient></defs>
+ <rect width="640" height="400" fill="url(#bg)"/><circle cx="320" cy="183" r="146" fill="#fbf6ed" opacity=".60"/>
+ <g fill="none" stroke="#f8f3e9" stroke-width="1.3" opacity=".75"><path d="M-50 329Q161 63 340 131T680 88M-42 349Q137 145 355 159T692 103M-20 382Q153 212 330 186T682 141"/></g>
+ <path d="M250 235Q224 111 321 101Q401 96 405 225L391 286H254Z" fill="#282f39"/><path d="M294 247h52v44q8 14 22 19l-48 32-49-32q20-8 23-19Z" fill="#bb8d76"/>
+ <path d="M152 400q21-87 118-105l50 35 48-35q103 20 124 105Z" fill="#47626e"/><path d="m263 299 57 31 45-31-45 95z" fill="#f6f2ea" opacity=".87"/><path d="M270 176q1-48 51-51 47 3 54 49l-4 46q-7 52-50 61-40-5-49-55Z" fill="#d4a48d"/>
+ <path d="M252 196Q249 114 309 109Q374 101 392 188Q342 169 321 138Q304 169 252 196Z" fill="#282f39"/><path d="M287 207q9-5 17 0m38 0q9-5 17 0" fill="none" stroke="#55464b" stroke-width="3" stroke-linecap="round"/>
+ <path d="M312 242q9 5 19 0" fill="none" stroke="#9d6255" stroke-width="3" stroke-linecap="round"/>
+ </svg>

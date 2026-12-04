@@ -1,0 +1,11 @@
+@media (prefers-reduced-motion: no-preference) {
+  .home-page .hero-carousel { animation: ll-home-image-in 1000ms cubic-bezier(.22,1,.36,1) both; }
+  .home-page .hero-content > h1,
+  .home-page .hero-content > .subtitle,
+  .home-page .hero-discover { animation: ll-home-copy-in 740ms cubic-bezier(.22,1,.36,1) both; }
+  .home-page .hero-content > h1 { animation-delay: 100ms; }
+  .home-page .hero-content > .subtitle { animation-delay: 210ms; }
+  .home-page .hero-discover { animation-delay: 325ms; }
+}
+@keyframes ll-home-image-in { from { opacity: .30; } to { opacity: 1; } }
+@keyframes ll-home-copy-in { from { opacity: 0; translate: 0 20px; } to { opacity: 1; translate: none; } }

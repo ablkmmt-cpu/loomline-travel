@@ -212,9 +212,9 @@ const revealGroups = [
   [".about-copy", ".plan-panel"],
 ];
 
-const revealItems = revealGroups.flatMap((selectors) =>
+const revealItems = document.body.classList.contains('home-page') ? [] : revealGroups.flatMap((selectors) =>
   Array.from(document.querySelectorAll(selectors.join(","))),
-).filter(item => !(document.body.classList.contains('home-page') && item.matches('.about-copy, .plan-panel')));
+);
 
 revealItems.forEach((item, index) => {
   item.classList.add("reveal-item");

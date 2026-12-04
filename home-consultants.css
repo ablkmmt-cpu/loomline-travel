@@ -13,10 +13,10 @@
 .home-consultant { display: flex; flex-direction: column; min-width: 0; }
 .home-consultant-photo { width: 100%; aspect-ratio: 1.22; overflow: hidden; border-radius: 6px; background-color: #dce5e8; }
 .home-consultant-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; display: block; }
-.home-consultant-placeholder { background-image: linear-gradient(145deg,#e0e9ef,#f1ede5); background-size: cover; background-repeat: no-repeat; }
-.photo-april { background-position: left top; }
-.photo-stephen { background-position: center top; }
-.photo-emma { background-position: right top; }
+.home-consultant-placeholder { background-image: linear-gradient(145deg,#e0e9ef,#f1ede5); background-size: cover; background-repeat: no-repeat; background-position: center; }
+.photo-april { background-image: url('assets/people/review-april.svg'); background-position: center; }
+.photo-stephen { background-image: url('assets/people/review-stephen.svg'); background-position: center; }
+.photo-emma { background-image: url('assets/people/review-emma.svg'); background-position: center; }
 .home-consultant-identity { margin-top: 22px; }
 .home-consultant-identity h3 { margin: 0; font-size: 30px; font-weight: 750; letter-spacing: -.035em; line-height: 1.15; }
 .home-consultant-identity p { margin: 7px 0 0; font-size: 15px; color: #6c6a65; line-height: 1.4; }
@@ -50,9 +50,9 @@
   .home-consultant { border: 1px solid rgba(20,40,58,.13); border-radius: 12px; overflow: hidden; padding: 0 var(--card-inset) 16px; --card-inset: clamp(12px,1.65vw,22px); background: #fff; }
   .home-consultant-photo { width: calc(100% + 2 * var(--card-inset)); margin-inline: calc(-1 * var(--card-inset)); height: auto; aspect-ratio: 16 / 10; flex: none; position: relative; border-radius: 0; background-color: #f2f0eb; }
   .home-consultant-placeholder { background-image: linear-gradient(145deg,#e0e9ef,#f1ede5); background-size: cover; position: relative; }
-  .photo-april { background-position: left top; }
-  .photo-stephen { background-position: center top; }
-  .photo-emma { background-position: right top; }
+  .photo-april { background-image: url('assets/people/review-april.svg'); background-position: center; }
+  .photo-stephen { background-image: url('assets/people/review-stephen.svg'); background-position: center; }
+  .photo-emma { background-image: url('assets/people/review-emma.svg'); background-position: center; }
   .home-consultant-photo::after { content: ''; position: absolute; inset: auto 0 0; height: 18%; background: linear-gradient(transparent,white); pointer-events: none; }
   .home-consultant-identity { margin-top: 0; }
   .home-consultant-name { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
