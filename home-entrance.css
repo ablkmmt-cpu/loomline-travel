@@ -1,11 +1,21 @@
+/* Never gate legibility on animation. Move a few pixels, once, with no fade or delay. */
 @media (prefers-reduced-motion: no-preference) {
-  .home-page .hero-carousel { animation: ll-home-image-in 1000ms cubic-bezier(.22,1,.36,1) both; }
-  .home-page .hero-content > h1,
-  .home-page .hero-content > .subtitle,
-  .home-page .hero-discover { animation: ll-home-copy-in 740ms cubic-bezier(.22,1,.36,1) both; }
-  .home-page .hero-content > h1 { animation-delay: 100ms; }
-  .home-page .hero-content > .subtitle { animation-delay: 210ms; }
-  .home-page .hero-discover { animation-delay: 325ms; }
+  .home-page .hero-content,
+  .home-page .home-entry-detail {
+    animation: ll-home-settle 400ms cubic-bezier(.18,.72,.27,1) both;
+  }
+  .home-page .hero-content { --ll-home-rise: 8px; }
+  .home-page .home-city-gallery.home-entry-detail { --ll-home-rise: 8px; }
+  @media (max-width: 760px) {
+    .home-page .hero-content,
+    .home-page .home-entry-detail {
+      --ll-home-rise: 4px;
+      animation-duration: 320ms;
+    }
+    .home-page .home-city-gallery.home-entry-detail { --ll-home-rise: 4px; }
+  }
 }
-@keyframes ll-home-image-in { from { opacity: .30; } to { opacity: 1; } }
-@keyframes ll-home-copy-in { from { opacity: 0; translate: 0 20px; } to { opacity: 1; translate: none; } }
+@keyframes ll-home-settle {
+  from { translate: 0 var(--ll-home-rise, 6px); }
+  to { translate: none; }
+}
