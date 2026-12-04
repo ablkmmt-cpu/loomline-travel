@@ -28,17 +28,27 @@
       const success = await loaded;
       if (run !== generation) return;
       if (success) {
-        slides[index].classList.remove('is-active');
+        const previous = slides[index];
+        const incoming = slides[next];
+        previous.classList.add('is-outgoing');
+        previous.classList.remove('is-active');
         index = next;
-        slides[index].classList.add('is-active');
+        incoming.classList.add('is-active');
+        // The incoming image fades over a fully visible photo, never a dark gap.
+        const clearPrevious = () => previous.classList.remove('is-outgoing');
+        incoming.addEventListener('transitionend', clearPrevious, {once: true});
+        setTimeout(() => {
+          incoming.removeEventListener('transitionend', clearPrevious);
+          clearPrevious();
+        }, 1000);
       }
       schedule();
     }, 6800);
   };
   if (hero) new IntersectionObserver(entries => {
-    inView = entries[0].isIntersecting;
+    inView = entries[0].isIntersecting && entries[0].intersectionRatio >= .35;
     schedule();
-  }, {threshold: 0}).observe(hero);
+  }, {threshold: .35}).observe(hero);
   document.addEventListener('visibilitychange', schedule);
   reduced.addEventListener('change', schedule);
 

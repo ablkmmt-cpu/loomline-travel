@@ -242,7 +242,7 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
 const hero = document.querySelector(".hero");
 const heroCarousel = document.querySelector(".hero-carousel");
 
-if (hero && heroCarousel && !reduceMotion) {
+if (hero && heroCarousel && !reduceMotion && !document.body.classList.contains('home-page')) {
   let parallaxFrame = 0;
 
   const updateHeroParallax = () => {

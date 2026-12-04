@@ -67,7 +67,7 @@
     runningAnimations.add(animation);
     try { await animation.finished; } catch {}
     runningAnimations.delete(animation);
-    animation.cancel();
+    if (options.fill !== 'both') animation.cancel();
   };
   const change = async (direction, target) => {
     requested = target ?? (requested + direction + cities.length) % cities.length;
@@ -99,11 +99,9 @@
     label.textContent = city.name;
     status.textContent = `${city.name}, experience ${current + 1} of ${cities.length}`;
     [...dots.children].forEach((dot, index) => dot.setAttribute('aria-pressed', String(index === current)));
-    await Promise.all([
-      animate(overlay, [{ opacity: 0, transform: 'scale(1.035)' }, { opacity: 1, transform: 'scale(1)' }], {duration: 460}),
-      ...[...description.children].map((element, index) => animate(element,
-        [{opacity: 0, transform: 'translateY(14px)'}, {opacity: 1, transform: 'translateY(0)'}], {delay: index * 45}))
-    ]);
+    await animate(overlay, [{opacity: 0}, {opacity: 1}], {
+      duration: 480, easing: 'cubic-bezier(.32,.02,.25,1)', fill: 'both'
+    });
     picture.querySelector('source')?.remove();
     img.removeAttribute('srcset');
     img.src = incoming.src;
