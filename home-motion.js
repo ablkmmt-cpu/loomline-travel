@@ -2,55 +2,7 @@
   if (!document.body.classList.contains('home-page')) return;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
-  // Decode the next scene while the current one remains visible. Pause off screen.
-  const slides = [...document.querySelectorAll('.hero-slide')];
   const hero = document.querySelector('.hero');
-  let index = Math.max(0, slides.findIndex(slide => slide.classList.contains('is-active')));
-  let timer;
-  let inView = true;
-  let generation = 0;
-  const ready = new WeakMap();
-  const prepare = slide => {
-    if (ready.has(slide)) return ready.get(slide);
-    if (slide.dataset.srcset) { slide.srcset = slide.dataset.srcset; delete slide.dataset.srcset; }
-    if (slide.dataset.src) { slide.src = slide.dataset.src; delete slide.dataset.src; }
-    const decoded = slide.decode().then(() => true).catch(() => { ready.delete(slide); return false; });
-    ready.set(slide, decoded);
-    return decoded;
-  };
-  const schedule = () => {
-    clearTimeout(timer);
-    const run = ++generation;
-    if (reduced.matches || document.hidden || !inView || slides.length < 2) return;
-    const next = (index + 1) % slides.length;
-    const loaded = prepare(slides[next]);
-    timer = setTimeout(async () => {
-      const success = await loaded;
-      if (run !== generation) return;
-      if (success) {
-        const previous = slides[index];
-        const incoming = slides[next];
-        previous.classList.add('is-outgoing');
-        previous.classList.remove('is-active');
-        index = next;
-        incoming.classList.add('is-active');
-        // The incoming image fades over a fully visible photo, never a dark gap.
-        const clearPrevious = () => previous.classList.remove('is-outgoing');
-        incoming.addEventListener('transitionend', clearPrevious, {once: true});
-        setTimeout(() => {
-          incoming.removeEventListener('transitionend', clearPrevious);
-          clearPrevious();
-        }, 1000);
-      }
-      schedule();
-    }, 6800);
-  };
-  if (hero) new IntersectionObserver(entries => {
-    inView = entries[0].isIntersecting && entries[0].intersectionRatio >= .35;
-    schedule();
-  }, {threshold: .35}).observe(hero);
-  document.addEventListener('visibilitychange', schedule);
-  reduced.addEventListener('change', schedule);
 
   // Native anchor navigation, with an offset measured from the actual header.
   const header = document.querySelector('.site-header');
