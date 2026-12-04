@@ -2632,3 +2632,41 @@
 @media (max-width: 355px) {
   .home-page .home-promises-grid { grid-template-columns: 1fr; }
 }
+
+/* Improve legibility locally, without dimming the whole photograph or moving type. */
+.home-page .hero {
+  --hero-copy-scrim: .12;
+}
+.home-page .hero:has(.hero-slide:is(.is-active,.is-outgoing):is([data-scene="great-wall"],[data-scene="beijing"])) {
+  --hero-copy-scrim: .32;
+}
+.home-page .hero:has(.hero-slide:is(.is-active,.is-outgoing):is([data-scene="shanghai"],[data-scene="guilin"])) {
+  --hero-copy-scrim: .70;
+}
+.home-page .hero .hero-content {
+  position: relative;
+  isolation: isolate;
+}
+.home-page .hero .hero-content::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -78px clamp(-100px, -7vw, -38px);
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 50%, #0c1928 0%, #0c1928e0 29%, #0c192867 56%, transparent 76%);
+  opacity: var(--hero-copy-scrim);
+  transition: opacity 300ms ease-out;
+}
+.home-page .hero .hero-content > h1 {
+  text-shadow: 0 2px 9px rgb(8 18 27 / 43%);
+}
+.home-page .hero .hero-content > .subtitle {
+  color: #fff8ee;
+  text-shadow: 0 1px 6px rgb(8 18 27 / 52%);
+}
+@media (max-width: 760px) {
+  .home-page .hero .hero-content::before { inset: -66px -54px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .hero .hero-content::before { transition: none; }
+}
