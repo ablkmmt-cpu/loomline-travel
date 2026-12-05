@@ -2633,27 +2633,24 @@
   .home-page .home-promises-grid { grid-template-columns: 1fr; }
 }
 
-/* Improve legibility locally, without dimming the whole photograph or moving type. */
-.home-page .hero .hero-content {
-  position: relative;
-  isolation: isolate;
-}
-.home-page .hero .hero-content::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: -78px clamp(-100px, -7vw, -38px);
+/* Full-bleed overlay: the local tint reaches transparent on the image layer. */
+.home-page .hero .hero-overlay {
   pointer-events: none;
-  background: radial-gradient(ellipse at 50% 50%, #0c1928 0%, #0c1928e0 29%, #0c192867 56%, transparent 76%);
-  opacity: .58;
+  background: radial-gradient(
+    ellipse clamp(305px, 52vw, 800px) clamp(210px, 30svh, 295px) at 50% 53%,
+    rgb(12 25 40 / 54%) 0%,
+    rgb(12 25 40 / 48%) 29%,
+    rgb(12 25 40 / 27%) 53%,
+    rgb(12 25 40 / 9%) 76%,
+    rgb(12 25 40 / 2%) 91%,
+    rgb(12 25 40 / 0%) 100%
+  );
 }
 .home-page .hero .hero-content > h1 {
+  color: #fff8eb;
   text-shadow: 0 2px 9px rgb(8 18 27 / 43%);
 }
 .home-page .hero .hero-content > .subtitle {
-  color: #fff8ee;
-  text-shadow: 0 1px 6px rgb(8 18 27 / 52%);
-}
-@media (max-width: 760px) {
-  .home-page .hero .hero-content::before { inset: -66px -54px; }
+  color: #eed4a7;
+  text-shadow: 0 1px 6px rgb(8 18 27 / 56%);
 }
